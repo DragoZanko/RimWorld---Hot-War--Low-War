@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HWLW_CookPackagedCombatMeal.label>preparar ración de combate</HWLW_CookPackagedCombatMeal.label>
+  <HWLW_CookPackagedCombatMeal.description>Prepara una ración de combate estilo hamburguesa usando carne, vegetales, medicina herbal y hojas de psicoide. Requiere un cocinero experto para equilibrar correctamente los aditivos químicos.</HWLW_CookPackagedCombatMeal.description>
+  <HWLW_CookPackagedCombatMeal.jobString>Cocinando ración de combate.</HWLW_CookPackagedCombatMeal.jobString>
+
+  <HWLW_CookPackagedCombatMeal_Bulk.label>preparar ración de combate x4</HWLW_CookPackagedCombatMeal_Bulk.label>
+  <HWLW_CookPackagedCombatMeal_Bulk.description>Prepara cuatro raciones de combate estilo hamburguesa en lote. Alta eficiencia para logística militar.</HWLW_CookPackagedCombatMeal_Bulk.description>
+  <HWLW_CookPackagedCombatMeal_Bulk.jobString>Cocinando raciones de combate en lote.</HWLW_CookPackagedCombatMeal_Bulk.jobString>
+
+
+
+  <HWLW_MakeOvertimeDrink.label>hacer bebida Overtime x2</HWLW_MakeOvertimeDrink.label>
+  <HWLW_MakeOvertimeDrink.description>Mezcla estimulantes militares con lácteos y chocolate para crear dos bebidas Overtime.</HWLW_MakeOvertimeDrink.description>
+  <HWLW_MakeOvertimeDrink.jobString>Sintetizando bebidas Overtime.</HWLW_MakeOvertimeDrink.jobString>
+
+
+
+  <HWLW_MakeSmokingPipe.label>fabricar pipa de fumar</HWLW_MakeSmokingPipe.label>
+  <HWLW_MakeSmokingPipe.description>Fabrica una pipa de madera desechable.</HWLW_MakeSmokingPipe.description>
+  <HWLW_MakeSmokingPipe.jobString>Fabricando pipa de fumar.</HWLW_MakeSmokingPipe.jobString>
+
+  <HWLW_MakeSmokingPipeBulk.label>fabricar pipas de fumar x4</HWLW_MakeSmokingPipeBulk.label>
+  <HWLW_MakeSmokingPipeBulk.description>Fabrica cuatro pipas de madera desechables al por mayor.</HWLW_MakeSmokingPipeBulk.description>
+  <HWLW_MakeSmokingPipeBulk.jobString>Fabricando pipas de fumar al por mayor.</HWLW_MakeSmokingPipeBulk.jobString>
+
+
+
+<HWLW_MakeFudel.label>preparar fudel</HWLW_MakeFudel.label>
+  <HWLW_MakeFudel.description>Preparar el simple fudel, solo se debe meter despertar en el té de psiquita y sacudir.</HWLW_MakeFudel.description>
+  <HWLW_MakeFudel.jobString>Preparando fudel.</HWLW_MakeFudel.jobString>
+
+  <HWLW_MakeFudelBulk.label>preparar fudel x4</HWLW_MakeFudelBulk.label>
+  <HWLW_MakeFudelBulk.description>Preparar cuatro dosis de fudel al por mayor. Solo se debe meter despertar en el té de psiquita y sacudir.</HWLW_MakeFudelBulk.description>
+  <HWLW_MakeFudelBulk.jobString>Preparando fudel al por mayor.</HWLW_MakeFudelBulk.jobString>
+
+
+
+  <HWLW_MakeDustyGold.label>preparar oro polvoriento</HWLW_MakeDustyGold.label>
+  <HWLW_MakeDustyGold.description>Muele ambrosía hasta obtener un polvo fino e infúndelo en cerveza. La mezcla se revuelve hasta que la ambrosía se licua por completo.</HWLW_MakeDustyGold.description>
+  <HWLW_MakeDustyGold.jobString>Preparando oro polvoriento.</HWLW_MakeDustyGold.jobString>
+
+  <HWLW_MakeDustyGoldBulk.label>preparar oro polvoriento x4</HWLW_MakeDustyGoldBulk.label>
+  <HWLW_MakeDustyGoldBulk.description>Muele una gran cantidad de ambrosía e infúndela en cerveza.</HWLW_MakeDustyGoldBulk.description>
+  <HWLW_MakeDustyGoldBulk.jobString>Preparando oro polvoriento en lote.</HWLW_MakeDustyGoldBulk.jobString>
+
+
+
+<HWLW_MakeGlobulyxyne.label>producir globulixina</HWLW_MakeGlobulyxyne.label>
+  <HWLW_MakeGlobulyxyne.description>Produce una dosis de globulixina.</HWLW_MakeGlobulyxyne.description>
+  <HWLW_MakeGlobulyxyne.jobString>Produciendo globulixina.</HWLW_MakeGlobulyxyne.jobString>
+
+  <HWLW_MakeGlobulyxyneBulk.label>producir globulixina x4</HWLW_MakeGlobulyxyneBulk.label>
+  <HWLW_MakeGlobulyxyneBulk.description>Produce cuatro dosis de globulixina.</HWLW_MakeGlobulyxyneBulk.description>
+  <HWLW_MakeGlobulyxyneBulk.jobString>Produciendo globulixina en masa.</HWLW_MakeGlobulyxyneBulk.jobString>
+
+
+
+
+
+
+
+  <HWLW_InstallSilverEye.label>instalar ojo de plata</HWLW_InstallSilverEye.label>
+  <HWLW_InstallSilverEye.description>Instala un ojo rudimentario elaborado directamente con plata pura.</HWLW_InstallSilverEye.description>
+  <HWLW_InstallSilverEye.jobString>Instalando ojo de plata.</HWLW_InstallSilverEye.jobString>
+
+
+
+  <HWLW_InstallBionicLiver.label>instalar hígado biónico</HWLW_InstallBionicLiver.label>
+  <HWLW_InstallBionicLiver.description>Instala un hígado biónico.</HWLW_InstallBionicLiver.description>
+  <HWLW_InstallBionicLiver.jobString>Instalando hígado biónico.</HWLW_InstallBionicLiver.jobString>
+
+
+
+
+
+
+
+  <MakeFragGrenadePotent.label>fabricar granadas potentes de fragmentación x10</MakeFragGrenadePotent.label>
+  <MakeFragGrenadePotent.description>Fabrica 10 granadas potentes de fragmentación.</MakeFragGrenadePotent.description>
+  <MakeFragGrenadePotent.jobString>Fabricando granadas potentes de fragmentación.</MakeFragGrenadePotent.jobString>
+
+
+
+  <MakeSemtexGrenade.label>fabricar granadas semtex x10</MakeSemtexGrenade.label>
+  <MakeSemtexGrenade.description>Fabrica 10 granadas de Semtex.</MakeSemtexGrenade.description>
+  <MakeSemtexGrenade.jobString>Fabricando granadas de Semtex.</MakeSemtexGrenade.jobString>
+
+</LanguageData>

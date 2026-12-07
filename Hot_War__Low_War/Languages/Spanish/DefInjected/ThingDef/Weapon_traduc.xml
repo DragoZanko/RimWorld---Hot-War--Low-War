@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HWLW_MeleeWeapon_SacrificialMachete.label>machete sacrificial</HWLW_MeleeWeapon_SacrificialMachete.label>
+  <HWLW_MeleeWeapon_SacrificialMachete.description>Una espada corta de diseño inusual. Su capacidad de corte puede ser aterradora para el ganado.</HWLW_MeleeWeapon_SacrificialMachete.description>
+  <HWLW_MeleeWeapon_SacrificialMachete.tools.0.label>mango</HWLW_MeleeWeapon_SacrificialMachete.tools.0.label>
+  <HWLW_MeleeWeapon_SacrificialMachete.tools.1.label>punta</HWLW_MeleeWeapon_SacrificialMachete.tools.1.label>
+  <HWLW_MeleeWeapon_SacrificialMachete.tools.2.label>filo</HWLW_MeleeWeapon_SacrificialMachete.tools.2.label>
+
+
+
+  <HWLW_MeleeWeapon_Dagger.label>daga</HWLW_MeleeWeapon_Dagger.label>
+  <HWLW_MeleeWeapon_Dagger.description>Un arma puntiaguda y estrecha diseñada para apuñalar. En noches frías y húmedas, puede ser tan temida como amada.</HWLW_MeleeWeapon_Dagger.description>
+  <HWLW_MeleeWeapon_Dagger.tools.0.label>mango</HWLW_MeleeWeapon_Dagger.tools.0.label>
+  <HWLW_MeleeWeapon_Dagger.tools.1.label>hoja</HWLW_MeleeWeapon_Dagger.tools.1.label>
+  <HWLW_MeleeWeapon_Dagger.tools.2.label>punta</HWLW_MeleeWeapon_Dagger.tools.2.label>
+
+
+
+
+
+
+
+  <HWLW_SmallShotgunBlast.label>disparo de escopeta pequeño</HWLW_SmallShotgunBlast.label>
+
+  <HWLW_taurus_Revolver.label>revólver Taurus</HWLW_taurus_Revolver.label>
+  <HWLW_taurus_Revolver.description>Un revólver de doble acción de estilo antiguo; durante su uso no se dispara con el arma tan elevada. No es muy potente, pero tiene suficiente alcance para frenar una amenaza y se desenfunda extremadamente rápido. Arma comunista; su uso está muy extendido entre tropas terroristas para combate a corta distancia (CQB), y también puede ser utilizada por mandos organizados centralizados en sus niveles inferiores.</HWLW_taurus_Revolver.description>
+  <HWLW_taurus_Revolver.tools.grip.label>empuñadura</HWLW_taurus_Revolver.tools.grip.label>
+  <HWLW_taurus_Revolver.tools.barrel.label>cañón</HWLW_taurus_Revolver.tools.barrel.label>
+
+
+
+  <HWLW_Bullet_BellyAndCherryRevolver.label>bala de revólver BellyAndCherry</HWLW_Bullet_BellyAndCherryRevolver.label>
+
+  <HWLW_BellyAndCherry_Revolver.label>revólver BellyAndCherry</HWLW_BellyAndCherry_Revolver.label>
+  <HWLW_BellyAndCherry_Revolver.description>Un revólver de doble acción de estilo antiguo con cañón basculante. No es muy potente, pero es rápido y preciso. Arma capitalista; no cuenta con un uso militar claro, pero se la reconoce como una buena opción para principiantes, ofreciendo una forma simple y segura de comenzar.</HWLW_BellyAndCherry_Revolver.description>
+  <HWLW_BellyAndCherry_Revolver.tools.grip.label>empuñadura</HWLW_BellyAndCherry_Revolver.tools.grip.label>
+  <HWLW_BellyAndCherry_Revolver.tools.barrel.label>cañón</HWLW_BellyAndCherry_Revolver.tools.barrel.label>
+
+
+
+<HWLW_Bullet_LoyaltyRevolver.label>bala de revólver Loyalty</HWLW_Bullet_LoyaltyRevolver.label>
+
+  <HWLW_Loyalty_Revolver.label>revólver Loyalty</HWLW_Loyalty_Revolver.label>
+  <HWLW_Loyalty_Revolver.description>Un revólver de doble acción de estilo antiguo con cañón inferior. Es potente y su característica principal es que puede disparar distintos calibres. Arma comunista; utilizada por comandos centralizados en sus unidades de búsqueda, excelente para eliminar tropas terroristas no alineadas y traidores.</HWLW_Loyalty_Revolver.description>
+  <HWLW_Loyalty_Revolver.tools.grip.label>empuñadura</HWLW_Loyalty_Revolver.tools.grip.label>
+  <HWLW_Loyalty_Revolver.tools.barrel.label>cañón</HWLW_Loyalty_Revolver.tools.barrel.label>
+
+
+
+  <HWLW_Bullet_Heavy.label>bala pesada</HWLW_Bullet_Heavy.label>
+
+  <HWLW_Cowgirl_Revolver.label>revólver Cowgirl</HWLW_Cowgirl_Revolver.label>
+  <HWLW_Cowgirl_Revolver.description>Un revólver de doble acción de estilo clásico con retroceso corto del cañón para un mejor control. Potente y preciso. Arma capitalista; los Rangers la describen como una gran opción para despejar zonas de peligro, fue utilizada en el pasado por fuerzas antiterroristas contra atacantes suicidas, así como por cazarrecompensas y comandos privados.</HWLW_Cowgirl_Revolver.description>
+  <HWLW_Cowgirl_Revolver.tools.grip.label>empuñadura</HWLW_Cowgirl_Revolver.tools.grip.label>
+  <HWLW_Cowgirl_Revolver.tools.barrel.label>cañón</HWLW_Cowgirl_Revolver.tools.barrel.label>
+
+
+
+
+
+<HWLW_Bullet_AutopistolGulag.label>bala de autopistola gulag</HWLW_Bullet_AutopistolGulag.label>
+
+  <HWLW_Autopistol_Gulag.label>autopistola gulag</HWLW_Autopistol_Gulag.label>
+  <HWLW_Autopistol_Gulag.description>Una pistola semiautomática de diseño antiguo accionada por retroceso corto; en su uso no se dispara sosteniendo el arma tan alta. Carece de alcance, pero es rápida de disparar. Un arma exótica; quizás fue un diseño capitalista, pero quedó obsoleta cuando los soldados pudieron elegir su equipamiento, lo que eventualmente llevó a su adopción incluso por parte de los comunistas.</HWLW_Autopistol_Gulag.description>
+  <HWLW_Autopistol_Gulag.tools.grip.label>empuñadura</HWLW_Autopistol_Gulag.tools.grip.label>
+  <HWLW_Autopistol_Gulag.tools.barrel.label>cañón</HWLW_Autopistol_Gulag.tools.barrel.label>
+
+
+
+  <HWLW_Autopistol_DeadDessert.label>pistola Dead Dessert</HWLW_Autopistol_DeadDessert.label>
+  <HWLW_Autopistol_DeadDessert.description>Una pistola semiautomática de diseño antiguo accionada por gas y cerrojo rotativo. Su diseño mecánico absorbe presiones masivas para ofrecer un gran poder de parada y alcance. Un arma capitalista; utilizada por mercenarios y comandos privados.</HWLW_Autopistol_DeadDessert.description>
+  <HWLW_Autopistol_DeadDessert.tools.grip.label>empuñadura</HWLW_Autopistol_DeadDessert.tools.grip.label>
+  <HWLW_Autopistol_DeadDessert.tools.barrel.label>cañón</HWLW_Autopistol_DeadDessert.tools.barrel.label>
+
+
+
+
+
+<HWLW_BKs-410u_SMG_Shotgun.label>escopeta subfusil BKs-410u</HWLW_BKs-410u_SMG_Shotgun.label>
+  <HWLW_BKs-410u_SMG_Shotgun.description>Una escopeta automática accionada por gas con un sistema interno de retroceso equilibrado. Cuando un soldado dispara, se siente más seguro con ráfagas, así que ¿por qué no disparar ráfagas más largas con más proyectiles? Un arma comunista; desaloja a ese lumpenproletariado que no se ganó un lugar con privacidad, y luego gana esa privacidad sirviendo al mando centralizado organizado.</HWLW_BKs-410u_SMG_Shotgun.description>
+  <HWLW_BKs-410u_SMG_Shotgun.tools.stock.label>culata</HWLW_BKs-410u_SMG_Shotgun.tools.stock.label>
+  <HWLW_BKs-410u_SMG_Shotgun.tools.barrel.label>cañón</HWLW_BKs-410u_SMG_Shotgun.tools.barrel.label>
+
+
+
+  <HWLW_UPAS.label>UPAS</HWLW_UPAS.label>
+  <HWLW_UPAS.description>Una escopeta de combate semiautomática. Diseñada para despejar zonas a corta distancia de forma agresiva. Un arma capitalista; poco usada, no porque tenga un problema, sino porque ella es el problema: no quieres entrar en su alcance y, si estás ahí, no dejes que te dispare.</HWLW_UPAS.description>
+  <HWLW_UPAS.tools.grip.label>empuñadura</HWLW_UPAS.tools.grip.label>
+  <HWLW_UPAS.tools.barrel.label>cañón</HWLW_UPAS.tools.barrel.label>
+
+
+
+
+
+<HWLW_Bullet_BKs-73u.label>bala de BKs-73u</HWLW_Bullet_BKs-73u.label>
+
+  <HWLW_BKs-73u_Rifle_SMG.label>fusil subfusil BKs-73u</HWLW_BKs-73u_Rifle_SMG.label>
+  <HWLW_BKs-73u_Rifle_SMG.description>Un fusil de asalto automático con un sistema interno de retroceso equilibrado, diseñado para la movilidad de las tropas. Un arma comunista; utilizada por la élite para asaltar agresivamente puntos débiles. Si no sabes quiénes son la élite, son los mejor equipados y con múltiples esposas que el mando centralizado organizado les otorga por su beneficioso servicio a la clase trabajadora.</HWLW_BKs-73u_Rifle_SMG.description>
+  <HWLW_BKs-73u_Rifle_SMG.tools.stock.label>culata</HWLW_BKs-73u_Rifle_SMG.tools.stock.label>
+  <HWLW_BKs-73u_Rifle_SMG.tools.barrel.label>cañón</HWLW_BKs-73u_Rifle_SMG.tools.barrel.label>
+
+
+
+  <HWLW_Bullet_B90b.label>bala de B90</HWLW_Bullet_B90b.label>
+
+  <HWLW_B90_SMG.label>subfusil B90</HWLW_B90_SMG.label>
+  <HWLW_B90_SMG.description>Un arma compacta tipo bullpup, alimentada por dos cargadores helicoidales de carga superior. Dispara balas rápidamente. Un arma exótica; nacida del capitalismo, pero que en realidad demostró no ser más que un lujo, un arma elegante... para una era más civilizada. Puedes usarla como accesorio para tu atuendo, como una broma o una provocación para tus enemigos, o incluso como un recordatorio de que la naturaleza siempre vuelve a cuestionar quién ha tenido éxito.</HWLW_B90_SMG.description>
+  <HWLW_B90_SMG.tools.stock.label>culata</HWLW_B90_SMG.tools.stock.label>
+  <HWLW_B90_SMG.tools.barrel.label>cañón</HWLW_B90_SMG.tools.barrel.label>
+
+
+
+
+
+<HWLW_Bullet_BK-37a.label>bala de BK-37</HWLW_Bullet_BK-37a.label>
+
+  <HWLW_BK-37_Rifle.label>fusil BK-37</HWLW_BK-37_Rifle.label>
+  <HWLW_BK-37_Rifle.description>Un fusil de asalto fiable accionado por gas. Alto retroceso a cambio de durabilidad, poder de parada y fácil mantenimiento. Un arma comunista; el arma reglamentaria para el soldado común.</HWLW_BK-37_Rifle.description>
+  <HWLW_BK-37_Rifle.tools.stock.label>culata</HWLW_BK-37_Rifle.tools.stock.label>
+  <HWLW_BK-37_Rifle.tools.barrel.label>cañón</HWLW_BK-37_Rifle.tools.barrel.label>
+
+
+
+  <HWLW_SCARIA-H_Rifle.label>fusil SCARIA-H</HWLW_SCARIA-H_Rifle.label>
+  <HWLW_SCARIA-H_Rifle.description>Un fusil de asalto de gran calibre. Elevado poder de parada y precisión a largo alcance, pero con un fuerte retroceso y un cargador limitado. Un arma capitalista; utilizada por mercenarios y comandos privados.</HWLW_SCARIA-H_Rifle.description>
+  <HWLW_SCARIA-H_Rifle.tools.stock.label>culata</HWLW_SCARIA-H_Rifle.tools.stock.label>
+  <HWLW_SCARIA-H_Rifle.tools.barrel.label>cañón</HWLW_SCARIA-H_Rifle.tools.barrel.label>
+
+
+
+
+
+<HWLW_Bullet_Dracova.label>bala de Dracova</HWLW_Bullet_Dracova.label>
+
+  <HWLW_Dracova_Sniper.label>francotirador Dracova</HWLW_Dracova_Sniper.label>
+  <HWLW_Dracova_Sniper.description>Un fusil de francotirador semiautomático fiable. Un arma comunista; utilizada por cazadores de humanos.</HWLW_Dracova_Sniper.description>
+  <HWLW_Dracova_Sniper.tools.stock.label>culata</HWLW_Dracova_Sniper.tools.stock.label>
+  <HWLW_Dracova_Sniper.tools.barrel.label>cañón</HWLW_Dracova_Sniper.tools.barrel.label>
+
+</LanguageData>

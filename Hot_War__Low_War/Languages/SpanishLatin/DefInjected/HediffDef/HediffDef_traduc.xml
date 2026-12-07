@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HWLW_OvertimeHigh.label>subidón de Overtime</HWLW_OvertimeHigh.label>
+  <HWLW_OvertimeHigh.labelNoun>un subidón de Overtime</HWLW_OvertimeHigh.labelNoun>
+  <HWLW_OvertimeHigh.description>Estimulantes activos en el torrente sanguíneo.</HWLW_OvertimeHigh.description>
+
+
+
+  <HWLW_SmokingPipeHigh.label>colocado (pipa)</HWLW_SmokingPipeHigh.label>
+  <HWLW_SmokingPipeHigh.labelNoun>un subidón de pipa</HWLW_SmokingPipeHigh.labelNoun>
+  <HWLW_SmokingPipeHigh.description>Químicos en el torrente sanguíneo provenientes de una pipa.</HWLW_SmokingPipeHigh.description>
+
+
+
+<HWLW_FudelHigh.label>subidón de fudel</HWLW_FudelHigh.label>
+  <HWLW_FudelHigh.labelNoun>un subidón de fudel</HWLW_FudelHigh.labelNoun>
+  <HWLW_FudelHigh.description>Los sentimientos positivos y negativos se anulan, solo queda el químico en las venas.</HWLW_FudelHigh.description>
+
+
+
+  <HWLW_DustyGoldHigh.label>oro polvoriento</HWLW_DustyGoldHigh.label>
+  <HWLW_DustyGoldHigh.labelNoun>un subidón de oro polvoriento</HWLW_DustyGoldHigh.labelNoun>
+  <HWLW_DustyGoldHigh.description>Alcohol infundido con ambrosía en el torrente sanguíneo.</HWLW_DustyGoldHigh.description>
+  
+  <HWLW_DustyGoldHigh.stages.warm.label>un poco acalorado</HWLW_DustyGoldHigh.stages.warm.label>
+  <HWLW_DustyGoldHigh.stages.tipsy.label>acalorado</HWLW_DustyGoldHigh.stages.tipsy.label>
+  <HWLW_DustyGoldHigh.stages.drunk.label>borracho</HWLW_DustyGoldHigh.stages.drunk.label>
+  <HWLW_DustyGoldHigh.stages.hammered.label>muy borracho</HWLW_DustyGoldHigh.stages.hammered.label>
+  <HWLW_DustyGoldHigh.stages.astral_trip.label>viaje astral</HWLW_DustyGoldHigh.stages.astral_trip.label>
+
+
+
+<HWLW_GlobulyxyneEffect.label>globulixina</HWLW_GlobulyxyneEffect.label>
+  <HWLW_GlobulyxyneEffect.description>Mejora química del sistema de respuesta inmunológica.</HWLW_GlobulyxyneEffect.description>
+
+
+
+
+
+
+
+  <HWLW_SilverEye.label>ojo de plata</HWLW_SilverEye.label>
+  <HWLW_SilverEye.labelNoun>un ojo de plata</HWLW_SilverEye.labelNoun>
+  <HWLW_SilverEye.description>Un ojo improvisado instalado, tallado en plata. No proporciona visión, pero llena la cuenca vacía para evitar la desfiguración.</HWLW_SilverEye.description>
+
+
+
+  <HWLW_BionicLiver.label>hígado biónico</HWLW_BionicLiver.label>
+  <HWLW_BionicLiver.labelNoun>un hígado biónico</HWLW_BionicLiver.labelNoun>
+  <HWLW_BionicLiver.description>Un hígado biónico instalado. Equipado con microfiltros avanzados y cámaras de síntesis química, limpia las toxinas de la sangre y procesa sustancias de manera mucho más eficiente que un hígado biológico.</HWLW_BionicLiver.description>
+
+</LanguageData>
