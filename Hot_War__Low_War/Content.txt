@@ -1,0 +1,44 @@
+Hello everyone, here's the mod's contents.
+
+
+
+++ Version 1.0
+
++ Apparel.
+- Intlink(Like the Gunlink, but expensive and unlockable via Marine Armor research. With CE, works like a radio backpack. With Biotech, gives MechBandwidth, HighMechtech research added, and cost increased).
+- Quilted Coat(blunt protection and great cold), Combat Coat(general protection and cold), Thick Coat(sharp protection and general climate).
+- Socks, winter socks, long socks. gloves, winter gloves, work gloves. shoes, elegant shoes, work boots. recon shoes, recon gloves, marine shoes, marine gloves.
+- Accessory: Forearm Crutch(More movement in exchange for manipulation).
+
++ Weapon.
+- Melee: sacrificial machete, dagger.
+- Revolver: taurus(taurus judge like, CE 45colt and 410bore), BellyAndCherry(CE 38special), loyalty(RSh-12 like, CE 460S&Wmag, 454casull and 45colt), CowGirl(CE 500S&Wmag).
+- Pistol: autopistol gulag(Glock20 like, CE 10mmAuto), DeadDessert(desert eagle like, CE 50AE).
+- Shotgun: BKs-410u(CE 410bore), UPAS(SPAS like, CE 12Gauge).
+- SMG: BKs-73u(AKs-74u like, CE 5.45x39mm), B90(CE 22lr).
+- Rifle: BK-37(AK-47 like, 7.62x39mm), SCARIA-H(SCAR-H like, CE 7.62x51mm).
+- Sniper: Dracova(SVD Dragunov, CE 7.62x54mm).
+
++ Consumables.
+- Meal: packaged combat meal(fusión of fine meal and packaged survival meal).
+- Medicine: globulyxyne(improvement of the immune system), packaged combat meal.
+- Drugs: overtime drink(little extra energy and happiness), smoking pipe(concentration for shooting.), fudel(extra energy), dusty gold(strong drink and hard blows).
+
++ Implants.
+- Silver eye, bionic liver.
+
++ Royalty.
+- cataphract shoes, cataphract gloves.
+
++ Biotech.
+- Kid socks, kid shoes, kid gloves.
+- Mechcommander Helmet and Mechlord Helmet with Toxic Environment Resistance +40%, and to the Mechlord Suit with a value of +20%.
+- With Odyssey, Vacsuit and VacsuitChildren with Toxic Environment Resistance +20%.
+
++ Ideology.
+- Rustic version of the Gladius.
+- Blindfold(suitable for nudists).
+
++ CE.
+- Potent grenade(large shrapnel), semtex grenade(impact area).
+- CombatBackpack.
