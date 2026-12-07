@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<RecipeDef ParentName="CookMealBase">
+    <defName>HWLW_CookPackagedCombatMeal</defName>
+    <label>make packaged combat meal</label>
+    <description>Prepare a burger-style combat ration using meat, vegetables, herbal medicine, and psychoid leaves. Requires a skilled cook to properly balance the chemical additives.</description>
+    <jobString>Cooking packaged combat meal.</jobString>
+    <workAmount>400</workAmount>
+    <recipeUsers>
+      <li>ElectricStove</li>
+      <li>FueledStove</li>
+    </recipeUsers>
+    <researchPrerequisite>PackagedSurvivalMeal</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>7</Cooking>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <categories><li>MeatRaw</li></categories>
+          <thingDefs><li>RawFungus</li></thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <categories><li>PlantFoodRaw</li></categories>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PsychoidLeaves</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <HWLW_PackagedCombatMeal>1</HWLW_PackagedCombatMeal>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>MeatRaw</li>
+        <li>PlantFoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+        <li>PsychoidLeaves</li>
+        <li>RawFungus</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="CookMealBase">
+    <defName>HWLW_CookPackagedCombatMeal_Bulk</defName>
+    <label>make packaged combat meal x4</label>
+    <description>Prepare four burger-style combat rations in bulk. High efficiency for military logistics.</description>
+    <jobString>Cooking packaged combat meals in bulk.</jobString>
+    <workAmount>1400</workAmount>
+    <recipeUsers>
+      <li>ElectricStove</li>
+      <li>FueledStove</li>
+    </recipeUsers>
+    <researchPrerequisite>PackagedSurvivalMeal</researchPrerequisite>
+    <skillRequirements>
+      <Cooking>7</Cooking>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <categories><li>MeatRaw</li></categories>
+          <thingDefs><li>RawFungus</li></thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <categories><li>PlantFoodRaw</li></categories>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>PsychoidLeaves</li></thingDefs></filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <products>
+      <HWLW_PackagedCombatMeal>4</HWLW_PackagedCombatMeal>
+    </products>
+    <fixedIngredientFilter>
+      <categories>
+        <li>MeatRaw</li>
+        <li>PlantFoodRaw</li>
+      </categories>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+        <li>PsychoidLeaves</li>
+        <li>RawFungus</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+
+
+
+  <RecipeDef>
+    <defName>HWLW_MakeOvertimeDrink</defName>
+    <label>make Overtime drink x2</label>
+    <description>Mix military stimulants with dairy and chocolate to create two Overtime drinks.</description>
+    <jobString>Synthesizing Overtime drinks.</jobString>
+    <workAmount>780</workAmount> <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <researchPrerequisites>
+      <li>GoJuiceProduction</li>
+      <li>PsychiteRefining</li>
+    </researchPrerequisites>
+    <skillRequirements>
+      <Cooking>7</Cooking>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>GoJuice</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Yayo</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Chocolate</li></thingDefs></filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Milk</li></thingDefs></filter>
+        <count>7</count>
+      </li>
+    </ingredients>
+    <products>
+      <HWLW_OvertimeDrink>2</HWLW_OvertimeDrink>
+    </products>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>GoJuice</li>
+        <li>Yayo</li>
+        <li>Chocolate</li>
+        <li>Milk</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+
+
+
+
+<RecipeDef>
+    <defName>HWLW_MakeSmokingPipe</defName>
+    <label>make smoking pipe</label>
+    <description>Craft a disposable smoking pipe.</description>
+    <jobString>Crafting smoking pipe.</jobString>
+    <workAmount>900</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>CraftingSpot</li>
+    </recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>SmokeleafJoint</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Flake</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WoodLog</li>
+        <li>SmokeleafJoint</li>
+        <li>Flake</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_SmokingPipe>1</HWLW_SmokingPipe>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>HWLW_MakeSmokingPipeBulk</defName>
+    <label>make smoking pipes x4</label>
+    <description>Craft four disposable smoking pipes in bulk.</description>
+    <jobString>Crafting smoking pipes in bulk.</jobString>
+    <workAmount>3200</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <workSkill>Cooking</workSkill>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>CraftingSpot</li>
+    </recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>WoodLog</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>SmokeleafJoint</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Flake</li></thingDefs></filter><count>4</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WoodLog</li>
+        <li>SmokeleafJoint</li>
+        <li>Flake</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_SmokingPipe>4</HWLW_SmokingPipe>
+    </products>
+  </RecipeDef>
+
+
+
+
+
+<RecipeDef>
+    <defName>HWLW_MakeFudel</defName>
+    <label>make fudel x2</label>
+    <description>Prepare two units of simple fudel, just put wake-up into psychite tea and shake.</description>
+    <jobString>Making fudel.</jobString>
+    <workAmount>240</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>CraftingSpot</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WakeUp</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PsychiteTea</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <HWLW_Fudel>2</HWLW_Fudel>
+    </products>
+    <researchPrerequisites>
+      <li>PsychoidBrewing</li>
+      <li>WakeUpProduction</li>
+    </researchPrerequisites>
+  </RecipeDef>
+
+
+
+
+
+<RecipeDef>
+    <defName>HWLW_MakeDustyGold</defName>
+    <label>make dusty gold</label>
+    <description>Grind ambrosia into a fine powder and infuse it into beer. The mixture is stirred until the ambrosia is completely liquefied.</description>
+    <jobString>Making dusty gold.</jobString>
+    <workAmount>420</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Brewing</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Ambrosia</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Beer</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Ambrosia</li>
+        <li>Beer</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_DustyGold>1</HWLW_DustyGold>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisites>
+      <li>Brewing</li>
+      <li>DrugProduction</li>
+    </researchPrerequisites>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>HWLW_MakeDustyGoldBulk</defName>
+    <label>make dusty gold x4</label>
+    <description>Grind a large amount of ambrosia and infuse it into beer.</description>
+    <jobString>Making dusty gold in bulk.</jobString>
+    <workAmount>1500</workAmount>
+    <workSpeedStat>DrugCookingSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Brewing</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Ambrosia</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Beer</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Ambrosia</li>
+        <li>Beer</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_DustyGold>4</HWLW_DustyGold>
+    </products>
+    <recipeUsers>
+      <li>Brewery</li>
+    </recipeUsers>
+    <researchPrerequisites>
+      <li>Brewing</li>
+      <li>DrugProduction</li>
+    </researchPrerequisites>
+  </RecipeDef>
+
+
+
+
+
+<RecipeDef>
+    <defName>HWLW_MakeGlobulyxyne</defName>
+    <label>make globulyxyne</label>
+    <description>Produce a dose of globulyxyne.</description>
+    <jobString>Making globulyxyne.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>PenoxycylineProduction</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Neutroamine</li>
+        <li>MedicineHerbal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_Globulyxyne>1</HWLW_Globulyxyne>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>HWLW_MakeGlobulyxyneBulk</defName>
+    <label>make globulyxyne x4</label>
+    <description>Produce four doses of globulyxyne.</description>
+    <jobString>Making globulyxyne in bulk.</jobString>
+    <workAmount>2100</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>PenoxycylineProduction</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Neutroamine</li>
+        <li>MedicineHerbal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <HWLW_Globulyxyne>4</HWLW_Globulyxyne>
+    </products>
+  </RecipeDef>
+
+</Defs>

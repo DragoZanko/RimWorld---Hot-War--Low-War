@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Intlink"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>0.01</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Intlink"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>0.01</ArmorRating_Blunt>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Intlink"]/statBases</xpath>
+        <value>
+          <NightVisionEfficiency_Apparel>0.80</NightVisionEfficiency_Apparel>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Intlink"]/equippedStatOffsets</xpath>
+        <value>
+          <equippedStatOffsets Inherit="False">
+            <AimingAccuracy>0.6</AimingAccuracy>
+            <ShootingAccuracyPawn>1.5</ShootingAccuracyPawn>
+            <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">12</MechBandwidth>
+          </equippedStatOffsets>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Intlink"]/apparel</xpath>
+        <value>
+          <layers Inherit="False">
+            <li>StrappedHead</li>
+          </layers>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_QuiltedCoat" or defName="HWLW_CombatCoat" or defName="HWLW_ThickCoat"]/statBases/StuffEffectMultiplierArmor</xpath>
+        <value>
+          <StuffEffectMultiplierArmor>4</StuffEffectMultiplierArmor>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_QuiltedCoat" or defName="HWLW_CombatCoat" or defName="HWLW_ThickCoat"]/statBases/Mass</xpath>
+        <value>
+          <Mass>3</Mass>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_QuiltedCoat" or defName="HWLW_CombatCoat" or defName="HWLW_ThickCoat"]/statBases</xpath>
+        <value>
+          <Bulk>10</Bulk>
+          <WornBulk>5</WornBulk>
+        </value>
+      </li>
+
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_QuiltedCoat"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_QuiltedCoat"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>1.1</ArmorRating_Blunt>
+        </value>
+      </li>
+
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_CombatCoat"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_CombatCoat"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+        </value>
+      </li>
+
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ThickCoat"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>1.8</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ThickCoat"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>1.1</ArmorRating_Blunt>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Socks" or defName="HWLW_WinterSocks" or defName="HWLW_Gloves" or defName="HWLW_WinterGloves" or defName="HWLW_Shoes"]/statBases/StuffEffectMultiplierArmor</xpath>
+        <value>
+          <StuffEffectMultiplierArmor>4</StuffEffectMultiplierArmor>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_LongSocks" or defName="HWLW_ElegantShoes"]/statBases/StuffEffectMultiplierArmor</xpath>
+        <value>
+          <StuffEffectMultiplierArmor>3</StuffEffectMultiplierArmor>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_WorkBoots"]/statBases/StuffEffectMultiplierArmor</xpath>
+        <value>
+          <StuffEffectMultiplierArmor>8</StuffEffectMultiplierArmor>
+        </value>
+      </li>
+
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Socks" or defName="HWLW_WinterSocks" or defName="HWLW_Gloves" or defName="HWLW_WinterGloves"]/statBases</xpath>
+        <value>
+          <Bulk>0.5</Bulk>
+          <WornBulk>0.25</WornBulk>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_LongSocks"]/statBases</xpath>
+        <value>
+          <Bulk>0.75</Bulk>
+          <WornBulk>0.25</WornBulk>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_WorkGloves" or defName="HWLW_ElegantShoes"]/statBases</xpath>
+        <value>
+          <Bulk>1</Bulk>
+          <WornBulk>0.5</WornBulk>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Shoes"]/statBases</xpath>
+        <value>
+          <Bulk>1.5</Bulk>
+          <WornBulk>0.75</WornBulk>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_WorkBoots"]/statBases</xpath>
+        <value>
+          <Bulk>2.5</Bulk>
+          <WornBulk>1.25</WornBulk>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationFindMod">
+        <mods>
+          <li>Biotech</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_KidSocks" or defName="HWLW_KidShoes" or defName="HWLW_KidGloves"]/statBases/StuffEffectMultiplierArmor</xpath>
+              <value>
+                <StuffEffectMultiplierArmor>4</StuffEffectMultiplierArmor>
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="HWLW_KidSocks" or defName="HWLW_KidGloves"]/statBases</xpath>
+              <value>
+                <Bulk>0.25</Bulk>
+                <WornBulk>0.15</WornBulk>
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="HWLW_KidShoes"]/statBases</xpath>
+              <value>
+                <Bulk>0.75</Bulk>
+                <WornBulk>0.4</WornBulk>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconGloves"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>9.6</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconGloves"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>20.4</ArmorRating_Blunt>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconShoes"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>16</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconShoes"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>34</ArmorRating_Blunt>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconShoes" or defName="HWLW_ReconGloves"]/statBases/Mass</xpath>
+        <value>
+          <Mass>1.5</Mass>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_ReconShoes" or defName="HWLW_ReconGloves"]/statBases</xpath>
+        <value>
+          <Bulk>4</Bulk>
+          <WornBulk>2</WornBulk>
+        </value>
+      </li>
+
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineGloves"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>14</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineGloves"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>31.5</ArmorRating_Blunt>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineShoes"]/statBases/ArmorRating_Sharp</xpath>
+        <value>
+          <ArmorRating_Sharp>20</ArmorRating_Sharp>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineShoes"]/statBases/ArmorRating_Blunt</xpath>
+        <value>
+          <ArmorRating_Blunt>45</ArmorRating_Blunt>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineShoes" or defName="HWLW_MarineGloves"]/statBases/Mass</xpath>
+        <value>
+          <Mass>2</Mass>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_MarineShoes" or defName="HWLW_MarineGloves"]/statBases</xpath>
+        <value>
+          <Bulk>5</Bulk>
+          <WornBulk>2.5</WornBulk>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationFindMod">
+        <mods>
+          <li>Royalty</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractGloves"]/statBases/ArmorRating_Sharp</xpath>
+              <value>
+                <ArmorRating_Sharp>22.4</ArmorRating_Sharp>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractGloves"]/statBases/ArmorRating_Blunt</xpath>
+              <value>
+                <ArmorRating_Blunt>48</ArmorRating_Blunt>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractShoes"]/statBases/ArmorRating_Sharp</xpath>
+              <value>
+                <ArmorRating_Sharp>28</ArmorRating_Sharp>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractShoes"]/statBases/ArmorRating_Blunt</xpath>
+              <value>
+                <ArmorRating_Blunt>60</ArmorRating_Blunt>
+              </value>
+            </li>
+            <li Class="PatchOperationReplace">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractShoes" or defName="HWLW_CataphractGloves"]/statBases/Mass</xpath>
+              <value>
+                <Mass>2.5</Mass>
+              </value>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="HWLW_CataphractShoes" or defName="HWLW_CataphractGloves"]/statBases</xpath>
+              <value>
+                <Bulk>6</Bulk>
+                <WornBulk>3</WornBulk>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>

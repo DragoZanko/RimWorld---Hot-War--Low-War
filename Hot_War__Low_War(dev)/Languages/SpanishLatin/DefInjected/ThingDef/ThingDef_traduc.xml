@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HWLW_PackagedCombatMeal.label>ración de combate</HWLW_PackagedCombatMeal.label>
+  <HWLW_PackagedCombatMeal.description>Una comida estilo hamburguesa con acompañamientos hechos de los mismos ingredientes, mejorada con aditivos para darle la personalidad faltante. Los conservantes permiten que esta manufactura se guarde para avances militares.</HWLW_PackagedCombatMeal.description>
+
+
+
+  <HWLW_OvertimeDrink.label>bebida Overtime</HWLW_OvertimeDrink.label>
+  <HWLW_OvertimeDrink.description>Una bebida dulce con diferentes texturas para la boca, desbloquea esas horas extras de trabajo tan jugosas para comprar más y compartir con amigos, no desbloquea la hora 25 del día.</HWLW_OvertimeDrink.description>
+  <HWLW_OvertimeDrink.ingestible.ingestCommandString>Beber {0}</HWLW_OvertimeDrink.ingestible.ingestCommandString>
+  <HWLW_OvertimeDrink.ingestible.ingestReportString>Bebiendo {0}.</HWLW_OvertimeDrink.ingestible.ingestReportString>
+
+
+
+  <HWLW_SmokingPipe.label>pipa de fumar</HWLW_SmokingPipe.label>
+  <HWLW_SmokingPipe.description>Una pipa de madera desechable utilizada para fumar una mezcla especial compactada en una bola verde. Es famosa entre los viajeros solitarios.</HWLW_SmokingPipe.description>
+  <HWLW_SmokingPipe.ingestible.ingestCommandString>Fumar {0}</HWLW_SmokingPipe.ingestible.ingestCommandString>
+  <HWLW_SmokingPipe.ingestible.ingestReportString>Fumando {0}.</HWLW_SmokingPipe.ingestible.ingestReportString>
+
+
+
+  <HWLW_Fudel.label>fudel</HWLW_Fudel.label>
+  <HWLW_Fudel.description>Los químicos que lo crearon no lograron hacer que nutriera el cuerpo como pretendían, lo tacharon como fracaso.</HWLW_Fudel.description>
+  <HWLW_Fudel.ingestible.ingestCommandString>Beber {0}</HWLW_Fudel.ingestible.ingestCommandString>
+  <HWLW_Fudel.ingestible.ingestReportString>Bebiendo {0}.</HWLW_Fudel.ingestible.ingestReportString>
+
+
+
+<HWLW_DustyGold.label>oro polvoriento</HWLW_DustyGold.label>
+  <HWLW_DustyGold.description>Alcohol infundido con ambrosía. Difícil de definir, imposible de olvidar.</HWLW_DustyGold.description>
+  <HWLW_DustyGold.ingestible.ingestCommandString>Beber {0}</HWLW_DustyGold.ingestible.ingestCommandString>
+  <HWLW_DustyGold.ingestible.ingestReportString>Bebiendo {0}.</HWLW_DustyGold.ingestible.ingestReportString>
+  <HWLW_DustyGold.tools.0.label>botella</HWLW_DustyGold.tools.0.label>
+
+
+
+<HWLW_Globulyxyne.label>Globulixina</HWLW_Globulyxyne.label>
+  <HWLW_Globulyxyne.description>Una droga que apoya el sistema inmune natural; se recomienda un uso consciente.</HWLW_Globulyxyne.description>
+  <HWLW_Globulyxyne.ingestible.ingestCommandString>Ingerir {0}</HWLW_Globulyxyne.ingestible.ingestCommandString>
+  <HWLW_Globulyxyne.ingestible.ingestReportString>Ingiriendo {0}.</HWLW_Globulyxyne.ingestible.ingestReportString>
+
+
+
+
+
+
+
+  <HWLW_BionicLiver.label>hígado biónico</HWLW_BionicLiver.label>
+  <HWLW_BionicLiver.description>Un hígado artificial avanzado. Equipado con microfiltros avanzados y cámaras de síntesis química, limpia las toxinas de la sangre y procesa sustancias de manera mucho más eficiente que un hígado biológico.</HWLW_BionicLiver.description>
+
+
+
+
+
+
+
+  <HWLW_CombatBackpack.label>mochila de combate</HWLW_CombatBackpack.label>
+  <HWLW_CombatBackpack.description>Una mochila grande para llevar más cosas.</HWLW_CombatBackpack.description>
+
+
+
+  <HWLW_ForearmCrutch.label>muleta de antebrazo</HWLW_ForearmCrutch.label>
+  <HWLW_ForearmCrutch.description>Muleta de antebrazo ajustable y plegable con soporte de abrazadera para mayor estabilidad, comodidad y portabilidad.</HWLW_ForearmCrutch.description>
+
+
+
+
+
+
+
+  <HWLW_QuiltedCoat.label>abrigo acolchado</HWLW_QuiltedCoat.label>
+  <HWLW_QuiltedCoat.description>Un abrigo relleno y acolchado, inspirado en un gambesón.</HWLW_QuiltedCoat.description>
+
+  <HWLW_CombatCoat.label>abrigo de combate</HWLW_CombatCoat.label>
+  <HWLW_CombatCoat.description>Un abrigo con capas protectoras de arpillera y piel.</HWLW_CombatCoat.description>
+
+  <HWLW_ThickCoat.label>abrigo grueso</HWLW_ThickCoat.label>
+  <HWLW_ThickCoat.description>Un abrigo de tejido especial diseñado para frenar y dispersar los ataques.</HWLW_ThickCoat.description>
+
+  <HWLW_ForearmCrutch.label>muleta de antebrazo</HWLW_ForearmCrutch.label>
+  <HWLW_ForearmCrutch.description>Una muleta de antebrazo plegable y ajustable con soporte de abrazadera para mayor estabilidad, comodidad y portabilidad.</HWLW_ForearmCrutch.description>
+
+  <HWLW_Intlink.label>intlink</HWLW_Intlink.label>
+  <HWLW_Intlink.description>Un visor táctico C4I, denominado Enlace de Inteligencia. Su uso habitual es coordinar fuego de apoyo preciso a larga distancia. Funciona en conjunto con binoculares.</HWLW_Intlink.description>
+
+  <HWLW_KidSocks.label>calcetines infantiles</HWLW_KidSocks.label>
+  <HWLW_KidSocks.description>Calcetines pequeños para niños.</HWLW_KidSocks.description>
+
+  <HWLW_KidShoes.label>zapatos infantiles</HWLW_KidShoes.label>
+  <HWLW_KidShoes.description>Zapatos pequeños para niños.</HWLW_KidShoes.description>
+
+  <HWLW_KidGloves.label>guantes infantiles</HWLW_KidGloves.label>
+  <HWLW_KidGloves.description>Pequeños guantes sin dedos para niños.</HWLW_KidGloves.description>
+
+  <HWLW_Socks.label>calcetines</HWLW_Socks.label>
+  <HWLW_Socks.description>Calcetines normales.</HWLW_Socks.description>
+
+  <HWLW_WinterSocks.label>calcetines de invierno</HWLW_WinterSocks.label>
+  <HWLW_WinterSocks.description>Calcetines para el clima frío.</HWLW_WinterSocks.description>
+
+  <HWLW_LongSocks.label>calcetines largos</HWLW_LongSocks.label>
+  <HWLW_LongSocks.description>Calcetines altos.</HWLW_LongSocks.description>
+
+  <HWLW_Shoes.label>zapatos</HWLW_Shoes.label>
+  <HWLW_Shoes.description>Zapatos normales.</HWLW_Shoes.description>
+
+  <HWLW_ElegantShoes.label>zapatos elegantes</HWLW_ElegantShoes.label>
+  <HWLW_ElegantShoes.description>Zapatos elegantes.</HWLW_ElegantShoes.description>
+
+  <HWLW_WorkBoots.label>botas de trabajo</HWLW_WorkBoots.label>
+  <HWLW_WorkBoots.description>Botas para trabajos peligrosos.</HWLW_WorkBoots.description>
+
+  <HWLW_Gloves.label>guantes</HWLW_Gloves.label>
+  <HWLW_Gloves.description>Guantes normales.</HWLW_Gloves.description>
+
+  <HWLW_WinterGloves.label>guantes de invierno</HWLW_WinterGloves.label>
+  <HWLW_WinterGloves.description>Guantes para el clima frío.</HWLW_WinterGloves.description>
+
+  <HWLW_WorkGloves.label>guantes de trabajo</HWLW_WorkGloves.label>
+  <HWLW_WorkGloves.description>Guantes protectores.</HWLW_WorkGloves.description>
+
+  <HWLW_ReconShoes.label>calzado de reconocimiento</HWLW_ReconShoes.label>
+  <HWLW_ReconShoes.description>Calzado de reconocimiento para exploradores.</HWLW_ReconShoes.description>
+
+  <HWLW_MarineShoes.label>calzado de marine</HWLW_MarineShoes.label>
+  <HWLW_MarineShoes.description>Calzado de marine.</HWLW_MarineShoes.description>
+
+  <HWLW_ReconGloves.label>guantes de reconocimiento</HWLW_ReconGloves.label>
+  <HWLW_ReconGloves.description>Guantes de reconocimiento para exploradores.</HWLW_ReconGloves.description>
+
+  <HWLW_MarineGloves.label>guantes de marine</HWLW_MarineGloves.label>
+  <HWLW_MarineGloves.description>Guantes de marine.</HWLW_MarineGloves.description>
+
+  <HWLW_CataphractShoes.label>calzado de catafracto</HWLW_CataphractShoes.label>
+  <HWLW_CataphractShoes.description>Calzado de catafracto para tropas pesadas.</HWLW_CataphractShoes.description>
+
+  <HWLW_CataphractGloves.label>guantes de catafracto</HWLW_CataphractGloves.label>
+  <HWLW_CataphractGloves.description>Guantes de catafracto para tropas pesadas.</HWLW_CataphractGloves.description>
+
+</LanguageData>

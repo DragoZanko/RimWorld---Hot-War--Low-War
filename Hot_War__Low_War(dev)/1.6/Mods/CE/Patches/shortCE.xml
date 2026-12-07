@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+
+
+<Operation Class="PatchOperationSequence">
+  <operations>
+    <li Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+      <value>
+        <li Class="CombatExtended.GunDrawExtension">
+          <DrawOffset>0.06,0.0</DrawOffset>
+          <CasingOffset>0,0.2</CasingOffset>
+          <CasingAngleOffset>-30</CasingAngleOffset>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/graphicData</xpath>
+      <value>
+        <drawSize>(1.1,1.1)</drawSize>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/tools</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <tools />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/tools</xpath>
+      <value>
+        <tools Inherit="False">
+          <li Class="CombatExtended.ToolCE">
+            <label>stock</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <armorPenetrationBlunt>2.755</armorPenetrationBlunt>
+            <power>8</power>
+            <cooldownTime>1.55</cooldownTime>
+            <chanceFactor>1.5</chanceFactor>
+            <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+          </li>
+          <li Class="CombatExtended.ToolCE">
+            <label>barrel</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <armorPenetrationBlunt>1.63</armorPenetrationBlunt>
+            <power>5</power>
+            <cooldownTime>2.02</cooldownTime>
+            <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+          </li>
+          <li Class="CombatExtended.ToolCE">
+            <label>muzzle</label>
+            <capacities>
+              <li>Poke</li>
+            </capacities>
+            <armorPenetrationBlunt>2.755</armorPenetrationBlunt>
+            <power>8</power>
+            <cooldownTime>1.55</cooldownTime>
+            <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+          </li>
+        </tools>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/equippedStatOffsets</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <equippedStatOffsets />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/equippedStatOffsets</xpath>
+      <value>
+        <equippedStatOffsets Inherit="False" />
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <comps />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/statBases</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <statBases />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/statBases</xpath>
+      <value>
+        <statBases Inherit="False">
+          <MaxHitPoints>100</MaxHitPoints>
+          <Flammability>0.5</Flammability>
+          <DeteriorationRate>2</DeteriorationRate>
+          <Beauty>-3</Beauty>
+          <SellPriceFactor>0.2</SellPriceFactor>
+          <WorkToMake>33000</WorkToMake>
+          <Mass>3</Mass>
+          <RangedWeapon_Cooldown>0.37</RangedWeapon_Cooldown>
+          <Bulk>5.3</Bulk>
+          <ShotSpread>0.07</ShotSpread>
+          <SwayFactor>1.1</SwayFactor>
+          <SightsEfficiency>1</SightsEfficiency>
+          <ToughnessRating>3</ToughnessRating>
+        </statBases>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/costList</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <costList />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>30</Steel>
+          <ComponentIndustrial>3</ComponentIndustrial>
+          <Chemfuel>7</Chemfuel>
+        </costList>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/verbs</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <verbs />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/verbs</xpath>
+      <value>
+        <verbs>
+          <li Class="CombatExtended.VerbPropertiesCE">
+            <recoilAmount>1.25</recoilAmount>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>True</hasStandardCommand>
+            <defaultProjectile>Bullet_410Bore_Buck</defaultProjectile>
+            <warmupTime>0.55</warmupTime>
+            <range>11</range>
+            <soundCast>Shot_Shotgun_NoRack</soundCast>
+            <soundCastTail>GunTail_Medium</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+            <burstShotCount>6</burstShotCount>
+          </li>
+        </verbs>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/weaponTags</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]</xpath>
+        <value>
+          <weaponTags />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/weaponTags</xpath>
+      <value>
+        <weaponTags Inherit="False">
+          <li>Gun</li>
+          <li>IndustrialGunAdvanced</li>
+          <li>ShortShots</li>
+          <li>CE_AI_BROOM</li>
+          <li>CE_SMG</li>
+        </weaponTags>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>16</magazineSize>
+          <reloadTime>3.7</reloadTime>
+          <ammoSet>AmmoSet_410Bore</ammoSet>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_BKs-410u_SMG_Shotgun"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aimedBurstShotCount>4</aimedBurstShotCount>
+          <aiUseBurstMode>True</aiUseBurstMode>
+          <aiAimMode>Snapshot</aiAimMode>
+        </li>
+      </value>
+    </li>
+  </operations>
+</Operation>
+
+
+
+
+
+<Operation Class="PatchOperationSequence">
+  <operations>
+    <li Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+      <value>
+        <li Class="CombatExtended.GunDrawExtension">
+          <DrawOffset>0.1,0.0</DrawOffset>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/graphicData</xpath>
+      <value>
+        <drawSize>(1.2,1.2)</drawSize>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/tools</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <tools />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/tools</xpath>
+      <value>
+        <tools Inherit="False">
+          <li Class="CombatExtended.ToolCE">
+            <label>grip</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <armorPenetrationBlunt>1.655</armorPenetrationBlunt>
+            <power>5</power>
+            <cooldownTime>1.55</cooldownTime>
+            <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+          </li>
+          <li Class="CombatExtended.ToolCE">
+            <label>barrel</label>
+            <capacities>
+              <li>Blunt</li>
+              <li>Poke</li>
+            </capacities>
+            <armorPenetrationBlunt>1.655</armorPenetrationBlunt>
+            <power>5</power>
+            <cooldownTime>1.55</cooldownTime>
+            <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+          </li>
+        </tools>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/equippedStatOffsets</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <equippedStatOffsets />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/equippedStatOffsets</xpath>
+      <value>
+        <equippedStatOffsets Inherit="False" />
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <comps />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/statBases</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <statBases />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/statBases</xpath>
+      <value>
+        <statBases Inherit="False">
+          <MaxHitPoints>100</MaxHitPoints>
+          <Flammability>0.3</Flammability>
+          <DeteriorationRate>2</DeteriorationRate>
+          <Beauty>-1</Beauty>
+          <SellPriceFactor>0.2</SellPriceFactor>
+          <WorkToMake>37000</WorkToMake>
+          <Mass>3.8</Mass>
+          <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+          <Bulk>7.8</Bulk>
+          <ShotSpread>0.2</ShotSpread>
+          <SwayFactor>1.55</SwayFactor>
+          <SightsEfficiency>0.8</SightsEfficiency>
+          <ToughnessRating>3.5</ToughnessRating>
+        </statBases>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/costList</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <costList />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>40</Steel>
+          <Plasteel>10</Plasteel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/verbs</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <verbs />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/verbs</xpath>
+      <value>
+        <verbs>
+          <li Class="CombatExtended.VerbPropertiesCE">
+            <recoilAmount>3.1</recoilAmount>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>True</hasStandardCommand>
+            <defaultProjectile>Bullet_12Gauge_Buck</defaultProjectile>
+            <warmupTime>0.5</warmupTime>
+            <range>15</range>
+            <soundCast>Shot_Shotgun</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+            <burstShotCount>2</burstShotCount>
+          </li>
+        </verbs>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/weaponTags</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]</xpath>
+        <value>
+          <weaponTags />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/weaponTags</xpath>
+      <value>
+        <weaponTags Inherit="False">
+          <li>Gun</li>
+          <li>IndustrialGunAdvanced</li>
+          <li>ShortShots</li>
+          <li>CE_AI_BROOM</li>
+        </weaponTags>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>8</magazineSize>
+          <reloadTime>0.7</reloadTime>
+          <reloadOneAtATime>True</reloadOneAtATime>
+          <ammoSet>AmmoSet_12Gauge</ammoSet>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_UPAS"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>Snapshot</aiAimMode>
+        </li>
+      </value>
+    </li>
+  </operations>
+</Operation>
+
+
+
+</Patch>

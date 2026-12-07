@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HWLW_OvertimeDrinkThought.stages.0.label>subidón de Overtime</HWLW_OvertimeDrinkThought.stages.0.label>
+  <HWLW_OvertimeDrinkThought.stages.0.description>Me siento energizado y concentrado.</HWLW_OvertimeDrinkThought.stages.0.description>
+
+
+
+
+
+  <HWLW_SmokingPipeHigh.stages.0.label>colocado por pipa</HWLW_SmokingPipeHigh.stages.0.label>
+  <HWLW_SmokingPipeHigh.stages.0.description>No me importa expresarme mal, que los demás entiendan lo que quieran, solo quiero sentirme el protagonista.</HWLW_SmokingPipeHigh.stages.0.description>
+
+
+
+
+
+  <HWLW_DustyGoldHigh.stages.dusty_gold_warmth.label>calidez de oro polvoriento</HWLW_DustyGoldHigh.stages.dusty_gold_warmth.label>
+  <HWLW_DustyGoldHigh.stages.dusty_gold_warmth.description>Me siento cálido y relajado.</HWLW_DustyGoldHigh.stages.dusty_gold_warmth.description>
+  
+  <HWLW_DustyGoldHigh.stages.quite_tipsy.label>bastante alegre</HWLW_DustyGoldHigh.stages.quite_tipsy.label>
+  <HWLW_DustyGoldHigh.stages.quite_tipsy.description>¡Me tambaleo un poco! Y es muy agradable.</HWLW_DustyGoldHigh.stages.quite_tipsy.description>
+  
+  <HWLW_DustyGoldHigh.stages.drunk.label>ebrio</HWLW_DustyGoldHigh.stages.drunk.label>
+  <HWLW_DustyGoldHigh.stages.drunk.description>¡Me siento lleno de ideas y no quiero pensar! ¡Quiero consumirme!</HWLW_DustyGoldHigh.stages.drunk.description>
+  
+  <HWLW_DustyGoldHigh.stages.hammered.label>completamente borracho</HWLW_DustyGoldHigh.stages.hammered.label>
+  <HWLW_DustyGoldHigh.stages.hammered.description>¡Mi! ¡Cabeza! ¡Va! ¡A! ¡Explotar! ¡Tu! ¡Cabeza! ¡La! ¡Haré! ¡Explotar!</HWLW_DustyGoldHigh.stages.hammered.description>
+  
+  <HWLW_DustyGoldHigh.stages.astral_trip.label>viaje astral</HWLW_DustyGoldHigh.stages.astral_trip.label>
+  <HWLW_DustyGoldHigh.stages.astral_trip.description>No estoy aquí...</HWLW_DustyGoldHigh.stages.astral_trip.description>
+
+</LanguageData>
