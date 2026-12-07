@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+
+
+<Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+        <value>
+          <li Class="CombatExtended.GunDrawExtension">
+            <DrawOffset>0.0,-0.04</DrawOffset>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>grip</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <chanceFactor>1.5</chanceFactor>
+              <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>barrel</label>
+              <capacities>
+                <li>Blunt</li>
+                <li>Poke</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/equippedStatOffsets</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <equippedStatOffsets />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/equippedStatOffsets</xpath>
+        <value>
+          <equippedStatOffsets Inherit="False" />
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <MaxHitPoints>100</MaxHitPoints>
+            <Flammability>0.5</Flammability>
+            <DeteriorationRate>2</DeteriorationRate>
+            <Beauty>-1</Beauty>
+            <SellPriceFactor>0.2</SellPriceFactor>
+            <WorkToMake>7500</WorkToMake>
+            <Mass>0.9</Mass>
+            <RangedWeapon_Cooldown>0.45</RangedWeapon_Cooldown>
+            <Bulk>1.9</Bulk>
+            <ShotSpread>0.15</ShotSpread>
+            <SwayFactor>0.95</SwayFactor>
+            <SightsEfficiency>0.7</SightsEfficiency>
+            <ToughnessRating>1.6</ToughnessRating>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/costList</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <costList />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/costList</xpath>
+        <value>
+          <costList>
+            <Steel>25</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+          </costList>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/verbs</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <verbs />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/verbs</xpath>
+        <value>
+          <verbs>
+            <li Class="CombatExtended.VerbPropertiesCE">
+              <recoilAmount>2.85</recoilAmount>
+              <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+              <hasStandardCommand>True</hasStandardCommand>
+              <warmupTime>0.4</warmupTime>
+              <range>9</range>
+              <muzzleFlashScale>9</muzzleFlashScale>
+              <defaultProjectile>Bullet_10mmAuto_FMJ</defaultProjectile>
+              <soundCast>Shot_Autopistol</soundCast>
+              <soundCastTail>GunTail_Light</soundCastTail>
+            </li>
+          </verbs>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>Gun</li>
+            <li>SimpleGun</li>
+            <li>Autopistol</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_Sidearm</li>
+          </weaponTags>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_AmmoUser">
+            <magazineSize>15</magazineSize>
+            <reloadTime>3.5</reloadTime>
+            <ammoSet>AmmoSet_10mmAuto</ammoSet>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_Gulag"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>Snapshot</aiAimMode>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+
+
+<Operation Class="PatchOperationSequence">
+  <operations>
+    <li Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+      <value>
+        <li Class="CombatExtended.GunDrawExtension">
+          <DrawOffset>0.0,-0.04</DrawOffset>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/tools</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <tools />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/tools</xpath>
+      <value>
+        <tools Inherit="False">
+          <li Class="CombatExtended.ToolCE">
+            <label>grip</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+            <power>2</power>
+            <cooldownTime>1.54</cooldownTime>
+            <chanceFactor>1.5</chanceFactor>
+            <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+          </li>
+          <li Class="CombatExtended.ToolCE">
+            <label>barrel</label>
+            <capacities>
+              <li>Blunt</li>
+              <li>Poke</li>
+            </capacities>
+            <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+            <power>2</power>
+            <cooldownTime>1.54</cooldownTime>
+            <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+          </li>
+        </tools>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/equippedStatOffsets</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <equippedStatOffsets />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/equippedStatOffsets</xpath>
+      <value>
+        <equippedStatOffsets Inherit="False" />
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <comps />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/statBases</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <statBases />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/statBases</xpath>
+      <value>
+        <statBases Inherit="False">
+          <MaxHitPoints>100</MaxHitPoints>
+          <Flammability>0.3</Flammability>
+          <DeteriorationRate>2</DeteriorationRate>
+          <Beauty>-1</Beauty>
+          <SellPriceFactor>0.2</SellPriceFactor>
+          <WorkToMake>8700</WorkToMake>
+          <Mass>1.7</Mass>
+          <RangedWeapon_Cooldown>0.49</RangedWeapon_Cooldown>
+          <Bulk>2.6</Bulk>
+          <ShotSpread>0.2</ShotSpread>
+          <SwayFactor>1.45</SwayFactor>
+          <SightsEfficiency>0.7</SightsEfficiency>
+          <ToughnessRating>3.7</ToughnessRating>
+        </statBases>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/costList</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <costList />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>35</Steel>
+          <Plasteel>15</Plasteel>
+          <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/verbs</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <verbs />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/verbs</xpath>
+      <value>
+        <verbs>
+          <li Class="CombatExtended.VerbPropertiesCE">
+            <recoilAmount>4.8</recoilAmount>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>True</hasStandardCommand>
+            <warmupTime>1.4</warmupTime>
+            <range>13</range>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <defaultProjectile>Bullet_50AE_FMJ</defaultProjectile>
+            <soundCast>Shot_Autopistol</soundCast>
+            <soundCastTail>GunTail_Medium</soundCastTail>
+          </li>
+        </verbs>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/weaponTags</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]</xpath>
+        <value>
+          <weaponTags />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/weaponTags</xpath>
+      <value>
+        <weaponTags Inherit="False">
+          <li>Gun</li>
+          <li>SimpleGun</li>
+          <li>Autopistol</li>
+          <li>CE_AI_BROOM</li>
+          <li>CE_Sidearm</li>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>7</magazineSize>
+          <reloadTime>3.8</reloadTime>
+          <ammoSet>AmmoSet_50AE</ammoSet>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_Autopistol_DeadDessert"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>Snapshot</aiAimMode>
+        </li>
+      </value>
+    </li>
+  </operations>
+</Operation>
+
+
+
+</Patch>

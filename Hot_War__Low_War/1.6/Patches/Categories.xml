@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Cloth" or defName="Synthread" or defName="DevilstrandCloth" or defName="Hyperweave"]/stuffProps/categories</xpath>
+        <value>
+          <li>Textil</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>

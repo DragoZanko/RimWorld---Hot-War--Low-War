@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <StuffCategoryDef>
+    <defName>Textil</defName>
+    <label>textil</label>
+    <noun>textil</noun>
+  </StuffCategoryDef>
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>HWLW_QuiltedCoat</defName>
+    <label>quilted coat</label>
+    <description>A padded coat, inspired by a gambeson.</description>
+    <graphicData>
+      <texPath>Apparel/Outer/QuiltedCoat/QuiltedCoat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <costStuffCount>60</costStuffCount>
+    <stuffCategories>
+      <li>Textil</li>
+    </stuffCategories>
+    <costList>
+      <WoolSheep>40</WoolSheep>
+    </costList>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>2</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>-0.20</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.10</ArmorRating_Blunt>
+      <ArmorRating_Heat>-0.20</ArmorRating_Heat>
+      <StuffEffectMultiplierInsulation_Cold>3.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>3</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ComfyTemperatureMax>-7</ComfyTemperatureMax>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Outer/QuiltedCoat/QuiltedCoat</wornGraphicPath>
+      <anyTechLevelCanUseForWarmth>true</anyTechLevelCanUseForWarmth>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>IndustrialAdvanced</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.4,0.3,0.15)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <min>(0.3,0.3,0.3)</min>
+          <max>(0.5,0.5,0.5)</max>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.5,0.5,0.5)</min>
+          <max>(1,1,1)</max>
+        </li>
+      </options>
+    </colorGenerator>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>220</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>HWLW_CombatCoat</defName>
+    <label>combat coat</label>
+    <description>A coat with protective layers: burlap and fur.</description>
+    <graphicData>
+      <texPath>Apparel/Outer/CombatCoat/CombatCoat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <costStuffCount>80</costStuffCount>
+    <stuffCategories>
+      <li>Textil</li>
+    </stuffCategories>
+    <costList>
+      <Leather_Light>20</Leather_Light>
+    </costList>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>3</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.20</ArmorRating_Heat>
+      <StuffEffectMultiplierInsulation_Cold>2.00</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>4</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ComfyTemperatureMax>-3</ComfyTemperatureMax>
+      <SuppressionPower>0.1</SuppressionPower>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Outer/CombatCoat/CombatCoat</wornGraphicPath>
+      <anyTechLevelCanUseForWarmth>true</anyTechLevelCanUseForWarmth>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <drawData>
+        <dataEast>
+          <layer>80</layer>
+        </dataEast>
+        <dataWest>
+          <layer>80</layer>
+        </dataWest>
+        <dataNorth>
+          <layer>73</layer>
+        </dataNorth>
+      </drawData>
+      <tags>
+        <li>IndustrialAdvanced</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.4,0.3,0.15)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <min>(0.3,0.3,0.3)</min>
+          <max>(0.5,0.5,0.5)</max>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.5,0.5,0.5)</min>
+          <max>(1,1,1)</max>
+        </li>
+      </options>
+    </colorGenerator>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>220</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>HWLW_ThickCoat</defName>
+    <label>thick coat</label>
+    <description>A coat specially woven, designed to catch and disperse attacks.</description>
+    <graphicData>
+      <texPath>Apparel/Outer/ThickCoat/ThickCoat</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.95</drawSize>
+    </graphicData>
+    <techLevel>Industrial</techLevel>
+    <costStuffCount>70</costStuffCount>
+    <stuffCategories>
+      <li>Textil</li>
+    </stuffCategories>
+    <costList>
+      <WoolMegasloth>30</WoolMegasloth>
+    </costList>
+    <thingCategories>
+      <li>ApparelMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>3</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
+      <StuffEffectMultiplierInsulation_Cold>1.50</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>3.5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <ComfyTemperatureMax>3</ComfyTemperatureMax>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Outer/ThickCoat/ThickCoat</wornGraphicPath>
+      <anyTechLevelCanUseForWarmth>true</anyTechLevelCanUseForWarmth>
+      <layers>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>IndustrialAdvanced</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(0.33,0.33,0.33)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.65,0.65,0.65)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>(0.4,0.3,0.15)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <min>(0.3,0.3,0.3)</min>
+          <max>(0.5,0.5,0.5)</max>
+        </li>
+        <li>
+          <weight>6</weight>
+          <min>(0.5,0.5,0.5)</min>
+          <max>(1,1,1)</max>
+        </li>
+      </options>
+    </colorGenerator>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>220</displayPriority>
+    </recipeMaker>
+  </ThingDef>
+
+
+
+
+
+  <ThingDef ParentName="ApparelNoQualityBase">
+    <defName>HWLW_ForearmCrutch</defName>
+    <label>forearm crutch</label>
+    <description>adjustable and folding forearm crutch with cuff support for enhanced stability, comfort, and portability.</description>
+    <techLevel>Industrial</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedPack</unfinishedThingDef>
+      <researchPrerequisites>
+        <li>HospitalBed</li>
+      </researchPrerequisites>
+      <recipeUsers>
+        <li>TableMachining</li>
+      </recipeUsers>
+      <useIngredientsForColor>false</useIngredientsForColor>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+      <displayPriority>320</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Plasteel>20</Plasteel>
+      <Steel>10</Steel>
+    </costList>
+    <graphicData>
+      <texPath>Apparel/ForearmCrutch</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>3600</WorkToMake>
+      <Mass>1</Mass>
+      <Flammability>0.4</Flammability>
+      <EquipDelay>0.7</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>0.30</MoveSpeed>
+      <GeneralLaborSpeed>-0.10</GeneralLaborSpeed>
+      <ConstructSuccessChance>-0.10</ConstructSuccessChance>
+      <PlantHarvestYield>-0.10</PlantHarvestYield>
+      <ShootingAccuracyPawn>-0.10</ShootingAccuracyPawn>
+      <MeleeHitChance>-1.0</MeleeHitChance>
+      <MedicalTendSpeed>-0.10</MedicalTendSpeed>
+      <MedicalTendQuality>-0.10</MedicalTendQuality>
+      <MedicalSurgerySuccessChance>-0.10</MedicalSurgerySuccessChance>
+      <TameAnimalChance>-0.10</TameAnimalChance>
+      <TrainAnimalChance>+0.10</TrainAnimalChance>
+    </equippedStatOffsets>
+    <thingCategories>
+      <li>ApparelUtility</li>
+    </thingCategories>
+    <generateAllowChance>0</generateAllowChance>
+    <apparel>
+      <careIfWornByCorpse>false</careIfWornByCorpse>
+      <careIfDamaged>false</careIfDamaged>
+      <wearPerDay>0</wearPerDay>
+      <bodyPartGroups>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Belt</li>
+      </layers>
+    </apparel>
+    <allowedArchonexusCount>1</allowedArchonexusCount>
+    <tradeTags>
+      <li>ApparelUtility</li>
+    </tradeTags>
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="ApparelArmorHelmetReconBase">
+    <defName>HWLW_Intlink</defName>
+    <label>intlink</label>
+    <description>A tactical C4I visor, called Intelligence Link. The typical use is coordinate accurate long range fire support from afar. Works in conjunction with binoculars.</description>
+    <graphicData>
+      <texPath>Apparel/Intlink/Intlink</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <equippedStatOffsets Inherit="False">
+      <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+      <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">12</MechBandwidth>
+    </equippedStatOffsets>
+    <modExtensions>
+        <li Class="CombatExtended.ApparelDefExtension" MayRequire="CETeam.CombatExtended">
+            <isRadioPack>true</isRadioPack>
+        </li>
+    </modExtensions>
+    <statBases>
+      <WorkToMake>17000</WorkToMake>
+      <ArmorRating_Sharp>0</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0</ArmorRating_Blunt>
+      <ArmorRating_Heat>0</ArmorRating_Heat>
+      <Insulation_Cold>0</Insulation_Cold>
+      <Insulation_Heat>0</Insulation_Heat>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>PoweredArmor</li>
+        <li MayRequire="Ludeon.RimWorld.Biotech">HighMechtech</li>
+      </researchPrerequisites>
+      <displayPriority>404</displayPriority>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <costList Inherit="False">
+      <Plasteel>30</Plasteel>
+      <ComponentSpacer>5</ComponentSpacer>
+      <SignalChip MayRequire="Ludeon.RimWorld.Biotech">1</SignalChip>
+      <PowerfocusChip MayRequire="Ludeon.RimWorld.Biotech">1</PowerfocusChip>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Intlink/Intlink</wornGraphicPath>
+      <renderSkipFlags>
+        <li>None</li>
+      </renderSkipFlags>
+      <countsAsClothingForNudity>false</countsAsClothingForNudity>
+      <bodyPartGroups Inherit="False">
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <defaultOutfitTags Inherit="False">
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Styleable" />
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

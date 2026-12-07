@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/StyleCategoryDef[defName="Rustic"]/thingDefStyles</xpath>
+    <value>
+      <li>
+        <thingDef>MeleeWeapon_Gladius</thingDef>
+        <styleDef>Rustic_Gladius</styleDef>
+      </li>
+    </value>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_Blindfold"]/apparel/countsAsClothingForNudity</xpath>
+    <value>
+      <countsAsClothingForNudity>true</countsAsClothingForNudity>
+    </value>
+  </Operation>
+
+</Patch>

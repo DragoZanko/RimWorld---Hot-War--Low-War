@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>handle</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages />
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+              <armorPenetrationSharp>0</armorPenetrationSharp>
+              <power>2</power>
+              <cooldownTime>1.4</cooldownTime>
+              <chanceFactor>0.33</chanceFactor>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>point</label>
+              <capacities>
+                <li>Stab</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages />
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+              <armorPenetrationSharp>0.4</armorPenetrationSharp>
+              <power>20</power>
+              <cooldownTime>1.4</cooldownTime>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>edge</label>
+              <capacities>
+                <li>Cut</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages>
+                  <li>
+                    <def>Cut</def>
+                    <amount>10</amount>
+                    <chance>1</chance>
+                  </li>
+                </extraMeleeDamages>
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.9</armorPenetrationBlunt>
+              <armorPenetrationSharp>0.6</armorPenetrationSharp>
+              <power>24</power>
+              <cooldownTime>1.3</cooldownTime>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/equippedStatOffsets</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]</xpath>
+          <value>
+            <equippedStatOffsets />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/equippedStatOffsets</xpath>
+        <value>
+          <equippedStatOffsets Inherit="False">
+            <MeleeCritChance>0.3</MeleeCritChance>
+            <MeleeDodgeChance>0.3</MeleeDodgeChance>
+            <MeleeParryChance>0.2</MeleeParryChance>
+          </equippedStatOffsets>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <Bulk>2</Bulk>
+            <MeleeCounterParryBonus>0.3</MeleeCounterParryBonus>
+            <Mass>0.7</Mass>
+            <WorkToMake>8500</WorkToMake>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_SacrificialMachete"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>MedievalMeleeDecent</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_Sidearm_Melee</li>
+          </weaponTags>
+        </value>
+      </li>
+
+
+
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>handle</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages />
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.2</armorPenetrationBlunt>
+              <armorPenetrationSharp>0</armorPenetrationSharp>
+              <power>1</power>
+              <cooldownTime>1.2</cooldownTime>
+              <chanceFactor>0.33</chanceFactor>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>blade</label>
+              <capacities>
+                <li>Cut</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages />
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.2</armorPenetrationBlunt>
+              <armorPenetrationSharp>0.2</armorPenetrationSharp>
+              <power>7</power>
+              <cooldownTime>1.1</cooldownTime>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>point</label>
+              <capacities>
+                <li>Stab</li>
+              </capacities>
+              <surpriseAttack>
+                <extraMeleeDamages>
+                  <li>
+                    <def>Stab</def>
+                    <amount>10</amount>
+                    <chance>1</chance>
+                  </li>
+                </extraMeleeDamages>
+              </surpriseAttack>
+              <extraMeleeDamages />
+              <armorPenetrationBlunt>0.4</armorPenetrationBlunt>
+              <armorPenetrationSharp>0.9</armorPenetrationSharp>
+              <power>15</power>
+              <cooldownTime>1</cooldownTime>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/equippedStatOffsets</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]</xpath>
+          <value>
+            <equippedStatOffsets />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/equippedStatOffsets</xpath>
+        <value>
+          <equippedStatOffsets Inherit="False">
+            <MeleeDodgeChance>0.1</MeleeDodgeChance>
+            <MeleeParryChance>0.1</MeleeParryChance>
+            <MeleeCritChance>0.7</MeleeCritChance>
+          </equippedStatOffsets>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <Bulk>1</Bulk>
+            <MeleeCounterParryBonus>0.2</MeleeCounterParryBonus>
+            <Mass>0.4</Mass>
+            <WorkToMake>2000</WorkToMake>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_MeleeWeapon_Dagger"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>MedievalMeleeDecent</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_Sidearm_Melee</li>
+          </weaponTags>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+</Patch>
