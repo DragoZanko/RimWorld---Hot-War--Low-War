@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<ThingDef ParentName="MealFineBase">
+    <defName>HWLW_PackagedCombatMeal</defName>
+    <label>packaged combat meal</label>
+    <description>A burger-style meal with sides made from the same ingredients, enhanced with additives to give it the missing personality. The preservatives allow this manufacture to be stored for military advances.</description>
+    <graphicData>
+      <texPath>Consumables/PackagedCombatMeal</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <DeteriorationRate>0.25</DeteriorationRate>
+      <MarketValue>29</MarketValue>
+      <Mass>0.3</Mass>
+      <WorkToMake>400</WorkToMake>
+    </statBases>
+    <ingestible>
+      <optimalityOffsetHumanlikes>10</optimalityOffsetHumanlikes>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+      <li Class="CompProperties_FoodPoisonable" />
+    </comps>
+</ThingDef>
+
+
+
+
+
+  <ThingStyleDef>
+    <defName>Rustic_Gladius</defName>
+    <graphicData>
+      <texPath>Weapons/CombatShovel</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingStyleDef>
+
+
+
+
+
+
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>HWLW_SilverEye</defName>
+    <label>silver eye</label>
+    <labelNoun>a silver eye</labelNoun>
+    <description>An installed makeshift eye carved out of silver. It provides no vision, but fills the empty socket to prevent disfigurement.</description>
+    <priceImpact>false</priceImpact>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.0</partEfficiency>
+    </addedPartProps>
+    <spawnThingOnRemoved>Silver</spawnThingOnRemoved>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>HWLW_InstallSilverEye</defName>
+    <label>install silver eye</label>
+    <description>Install a crude eye fashioned directly from raw silver.</description>
+    <descriptionHyperlinks><ThingDef>Silver</ThingDef></descriptionHyperlinks>
+    <jobString>Installing silver eye.</jobString>
+    <workAmount>300</workAmount>
+    <skillRequirements>
+      <Medicine>1</Medicine>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Silver</li>
+          </thingDefs>
+        </filter>
+        <count>0.1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Eye</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>HWLW_SilverEye</addsHediff>
+    <uiIconThing>Silver</uiIconThing>
+  </RecipeDef>
+
+
+
+  <HediffDef ParentName="AddedBodyPartBase">
+    <defName>HWLW_BionicLiver</defName>
+    <label>bionic liver</label>
+    <labelNoun>a bionic liver</labelNoun>
+    <description>An installed bionic liver. Equipped with advanced micro-filters and chemical synthesis chambers, it cleans toxins from the blood and processes substances far more efficiently than a biological liver.</description>
+    <descriptionHyperlinks><ThingDef>HWLW_BionicLiver</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>HWLW_BionicLiver</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1.25</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>HWLW_BionicLiver</defName>
+    <label>bionic liver</label>
+    <description>An advanced artificial liver. Equipped with advanced micro-filters and chemical synthesis chambers, it cleans toxins from the blood and processes substances far more efficiently than a biological liver.</description>
+    <descriptionHyperlinks><RecipeDef>HWLW_InstallBionicLiver</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+    <defName>HWLW_InstallBionicLiver</defName>
+    <label>install bionic liver</label>
+    <description>Install a bionic liver.</description>
+    <descriptionHyperlinks>
+      <ThingDef>HWLW_BionicLiver</ThingDef>
+      <HediffDef>HWLW_BionicLiver</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing bionic liver.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>HWLW_BionicLiver</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>HWLW_BionicLiver</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Liver</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>HWLW_BionicLiver</addsHediff>
+  </RecipeDef>
+
+</Defs>
