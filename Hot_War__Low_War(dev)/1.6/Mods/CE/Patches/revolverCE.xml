@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+        <value>
+          <li Class="CombatExtended.GunDrawExtension">
+            <DrawSize>1.00,1.00</DrawSize>
+            <DrawOffset>0.0,-0.04</DrawOffset>
+            <DropCasingWhenReload>true</DropCasingWhenReload>
+            <AdvancedCasingVariables>true</AdvancedCasingVariables>
+            <CasingRotationRandomRange>20</CasingRotationRandomRange>
+            <CasingOffset>-0.1,0.05</CasingOffset>
+            <CasingSpeedOverrideRange>1.5~2</CasingSpeedOverrideRange>
+            <CasingAngleOffset>-135</CasingAngleOffset>
+            <CasingLifeTimeMultiplier>2</CasingLifeTimeMultiplier>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>grip</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <chanceFactor>1.5</chanceFactor>
+              <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>barrel</label>
+              <capacities>
+                <li>Blunt</li>
+                <li>Poke</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <MaxHitPoints>100</MaxHitPoints>
+            <Flammability>0.5</Flammability>
+            <DeteriorationRate>2</DeteriorationRate>
+            <Beauty>-3</Beauty>
+            <SellPriceFactor>0.2</SellPriceFactor>
+            <WorkToMake>4500</WorkToMake>
+            <Mass>0.9</Mass>
+            <RangedWeapon_Cooldown>0.39</RangedWeapon_Cooldown>
+            <Bulk>1.9</Bulk>
+            <ShotSpread>0.2</ShotSpread>
+            <SwayFactor>1.18</SwayFactor>
+            <SightsEfficiency>0.7</SightsEfficiency>
+            <ToughnessRating>1.6</ToughnessRating>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/costList</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <costList />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/costList</xpath>
+        <value>
+          <costList>
+            <Steel>21</Steel>
+            <WoodLog>3</WoodLog>
+            <Chemfuel>3</Chemfuel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+          </costList>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/verbs</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <verbs />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/verbs</xpath>
+        <value>
+          <verbs>
+            <li Class="CombatExtended.VerbPropertiesCE">
+              <recoilAmount>2.6</recoilAmount>
+              <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+              <hasStandardCommand>True</hasStandardCommand>
+              <warmupTime>0.4</warmupTime>
+              <range>6</range>
+              <muzzleFlashScale>9</muzzleFlashScale>
+              <defaultProjectile>Bullet_45Colt_HV_FMJ</defaultProjectile>
+              <soundCast>Shot_Revolver</soundCast>
+              <soundCastTail>GunTail_Light</soundCastTail>
+            </li>
+          </verbs>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>Gun</li>
+            <li>SimpleGun</li>
+            <li>Revolver</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_Sidearm</li>
+          </weaponTags>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_AmmoUser">
+            <magazineSize>6</magazineSize>
+            <reloadTime>4.2</reloadTime>
+            <ammoSet>AmmoSet_45Colt410Bore</ammoSet>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_taurus_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>Snapshot</aiAimMode>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+        <value>
+          <li Class="CombatExtended.GunDrawExtension">
+            <DrawSize>1.00,1.00</DrawSize>
+            <DrawOffset>0.0,-0.04</DrawOffset>
+            <DropCasingWhenReload>true</DropCasingWhenReload>
+            <AdvancedCasingVariables>true</AdvancedCasingVariables>
+            <CasingRotationRandomRange>20</CasingRotationRandomRange>
+            <CasingOffset>-0.1,0.05</CasingOffset>
+            <CasingSpeedOverrideRange>1.5~2</CasingSpeedOverrideRange>
+            <CasingAngleOffset>-135</CasingAngleOffset>
+            <CasingLifeTimeMultiplier>2</CasingLifeTimeMultiplier>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>grip</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <chanceFactor>1.5</chanceFactor>
+              <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>barrel</label>
+              <capacities>
+                <li>Blunt</li>
+                <li>Poke</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <MaxHitPoints>100</MaxHitPoints>
+            <Flammability>0.5</Flammability>
+            <DeteriorationRate>2</DeteriorationRate>
+            <Beauty>-1</Beauty>
+            <SellPriceFactor>0.2</SellPriceFactor>
+            <WorkToMake>5000</WorkToMake>
+            <Mass>0.8</Mass>
+            <RangedWeapon_Cooldown>0.21</RangedWeapon_Cooldown>
+            <Bulk>1.8</Bulk>
+            <ShotSpread>0.13</ShotSpread>
+            <SwayFactor>1.05</SwayFactor>
+            <SightsEfficiency>0.7</SightsEfficiency>
+            <ToughnessRating>1.6</ToughnessRating>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/costList</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <costList />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/costList</xpath>
+        <value>
+          <costList>
+            <Steel>20</Steel>
+            <WoodLog>1</WoodLog>
+            <Chemfuel>4</Chemfuel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+          </costList>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/verbs</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <verbs />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/verbs</xpath>
+        <value>
+          <verbs>
+            <li Class="CombatExtended.VerbPropertiesCE">
+              <recoilAmount>1.15</recoilAmount>
+              <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+              <hasStandardCommand>True</hasStandardCommand>
+              <warmupTime>0.5</warmupTime>
+              <range>11</range>
+              <muzzleFlashScale>9</muzzleFlashScale>
+              <defaultProjectile>Bullet_38Special_FMJ</defaultProjectile>
+              <soundCast>Shot_Revolver</soundCast>
+              <soundCastTail>GunTail_Light</soundCastTail>
+            </li>
+          </verbs>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>Gun</li>
+            <li>SimpleGun</li>
+            <li>Revolver</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_Sidearm</li>
+          </weaponTags>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_AmmoUser">
+            <magazineSize>6</magazineSize>
+            <reloadTime>2.8</reloadTime>
+            <ammoSet>AmmoSet_38Special</ammoSet>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_BellyAndCherry_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>Snapshot</aiAimMode>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+
+
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationAddModExtension">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+        <value>
+          <li Class="CombatExtended.GunDrawExtension">
+            <DrawSize>0.90,0.90</DrawSize>
+            <DrawOffset>0.0,-0.04</DrawOffset>
+            <DropCasingWhenReload>true</DropCasingWhenReload>
+            <AdvancedCasingVariables>true</AdvancedCasingVariables>
+            <CasingRotationRandomRange>20</CasingRotationRandomRange>
+            <CasingOffset>-0.1,0.05</CasingOffset>
+            <CasingSpeedOverrideRange>1.5~2</CasingSpeedOverrideRange>
+            <CasingAngleOffset>-135</CasingAngleOffset>
+            <CasingLifeTimeMultiplier>2</CasingLifeTimeMultiplier>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/tools</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <tools />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/tools</xpath>
+        <value>
+          <tools Inherit="False">
+            <li Class="CombatExtended.ToolCE">
+              <label>grip</label>
+              <capacities>
+                <li>Blunt</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <chanceFactor>1.5</chanceFactor>
+              <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+            </li>
+            <li Class="CombatExtended.ToolCE">
+              <label>barrel</label>
+              <capacities>
+                <li>Blunt</li>
+                <li>Poke</li>
+              </capacities>
+              <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+              <power>2</power>
+              <cooldownTime>1.54</cooldownTime>
+              <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+            </li>
+          </tools>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <comps />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <statBases />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/statBases</xpath>
+        <value>
+          <statBases Inherit="False">
+            <MaxHitPoints>100</MaxHitPoints>
+            <Flammability>0.5</Flammability>
+            <DeteriorationRate>2</DeteriorationRate>
+            <Beauty>-3</Beauty>
+            <SellPriceFactor>0.2</SellPriceFactor>
+            <WorkToMake>7000</WorkToMake>
+            <Mass>2.5</Mass>
+            <RangedWeapon_Cooldown>0.46</RangedWeapon_Cooldown>
+            <Bulk>3.8</Bulk>
+            <ShotSpread>0.15</ShotSpread>
+            <SwayFactor>1.85</SwayFactor>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ToughnessRating>3.2</ToughnessRating>
+          </statBases>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/costList</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <costList />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/costList</xpath>
+        <value>
+          <costList>
+            <Steel>40</Steel>
+            <Chemfuel>5</Chemfuel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+          </costList>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/verbs</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <verbs />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/verbs</xpath>
+        <value>
+          <verbs>
+            <li Class="CombatExtended.VerbPropertiesCE">
+              <recoilAmount>4.1</recoilAmount>
+              <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+              <hasStandardCommand>True</hasStandardCommand>
+              <warmupTime>1.6</warmupTime>
+              <range>22</range>
+              <muzzleFlashScale>9</muzzleFlashScale>
+              <defaultProjectile>Bullet_460SWMagnum_FMJ</defaultProjectile>
+              <soundCast>Shot_Revolver</soundCast>
+              <soundCastTail>GunTail_Heavy</soundCastTail>
+            </li>
+          </verbs>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/weaponTags</xpath>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]</xpath>
+          <value>
+            <weaponTags />
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/weaponTags</xpath>
+        <value>
+          <weaponTags Inherit="False">
+            <li>Gun</li>
+            <li>SimpleGun</li>
+            <li>Revolver</li>
+            <li>CE_OneHandedWeapon</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_Sidearm</li>
+          </weaponTags>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_AmmoUser">
+            <magazineSize>5</magazineSize>
+            <reloadTime>4.8</reloadTime>
+            <ammoSet>AmmoSet_460SWMagnum_Revolver</ammoSet>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        <match Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+        </match>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Loyalty_Revolver"]/comps</xpath>
+        <value>
+          <li Class="CombatExtended.CompProperties_FireModes">
+            <aiAimMode>AimedShot</aiAimMode>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+
+
+
+<Operation Class="PatchOperationSequence">
+  <operations>
+    <li Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+      <value>
+        <li Class="CombatExtended.GunDrawExtension">
+          <DrawSize>0.90,0.90</DrawSize>
+          <DrawOffset>0.0,-0.04</DrawOffset>
+          <DropCasingWhenReload>true</DropCasingWhenReload>
+          <AdvancedCasingVariables>true</AdvancedCasingVariables>
+          <CasingRotationRandomRange>20</CasingRotationRandomRange>
+          <CasingOffset>-0.1,0.05</CasingOffset>
+          <CasingSpeedOverrideRange>1.5~2</CasingSpeedOverrideRange>
+          <CasingAngleOffset>-135</CasingAngleOffset>
+          <CasingLifeTimeMultiplier>2</CasingLifeTimeMultiplier>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/tools</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <tools />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/tools</xpath>
+      <value>
+        <tools Inherit="False">
+          <li Class="CombatExtended.ToolCE">
+            <label>grip</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+            <power>2</power>
+            <cooldownTime>1.54</cooldownTime>
+            <chanceFactor>1.5</chanceFactor>
+            <linkedBodyPartsGroup>Grip</linkedBodyPartsGroup>
+          </li>
+          <li Class="CombatExtended.ToolCE">
+            <label>barrel</label>
+            <capacities>
+              <li>Blunt</li>
+              <li>Poke</li>
+            </capacities>
+            <armorPenetrationBlunt>0.555</armorPenetrationBlunt>
+            <power>2</power>
+            <cooldownTime>1.54</cooldownTime>
+            <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+          </li>
+        </tools>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <comps />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/statBases</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <statBases />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/statBases</xpath>
+      <value>
+        <statBases Inherit="False">
+          <MaxHitPoints>100</MaxHitPoints>
+          <Flammability>0.5</Flammability>
+          <DeteriorationRate>2</DeteriorationRate>
+          <Beauty>-1</Beauty>
+          <SellPriceFactor>0.2</SellPriceFactor>
+          <WorkToMake>8000</WorkToMake>
+          <Mass>2.7</Mass>
+          <RangedWeapon_Cooldown>0.46</RangedWeapon_Cooldown>
+          <Bulk>4.1</Bulk>
+          <ShotSpread>0.08</ShotSpread>
+          <SwayFactor>2</SwayFactor>
+          <SightsEfficiency>1.5</SightsEfficiency>
+          <ToughnessRating>3.2</ToughnessRating>
+        </statBases>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/costList</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <costList />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>45</Steel>
+          <Chemfuel>5</Chemfuel>
+          <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/verbs</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <verbs />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/verbs</xpath>
+      <value>
+        <verbs>
+          <li Class="CombatExtended.VerbPropertiesCE">
+            <recoilAmount>2.3</recoilAmount>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>True</hasStandardCommand>
+            <warmupTime>2</warmupTime>
+            <range>29</range>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <defaultProjectile>Bullet_500SWMagnum_FMJ</defaultProjectile>
+            <soundCast>Shot_Revolver</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+          </li>
+        </verbs>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/weaponTags</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]</xpath>
+        <value>
+          <weaponTags />
+        </value>
+      </nomatch>
+    </li>
+    <li Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/weaponTags</xpath>
+      <value>
+        <weaponTags Inherit="False">
+          <li>Gun</li>
+          <li>SimpleGun</li>
+          <li>Revolver</li>
+          <li>CE_Sidearm</li>
+          <li>CE_AI_BROOM</li>
+          <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>5</magazineSize>
+          <reloadTime>5</reloadTime>
+          <ammoSet>AmmoSet_500SWMagnum</ammoSet>
+        </li>
+      </value>
+    </li>
+    <li Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      <match Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps/li[@Class="CombatExtended.CompProperties_FireModes"]</xpath>
+      </match>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="HWLW_Cowgirl_Revolver"]/comps</xpath>
+      <value>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>AimedShot</aiAimMode>
+        </li>
+      </value>
+    </li>
+  </operations>
+</Operation>
+
+
+
+</Patch>
