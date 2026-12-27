@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<ThingDef ParentName="DrugBase">
+  <defName>HWLW_OvertimeDrink</defName>
+  <label>Overtime drink</label>
+  <description>A sweet beverage with different textures for the mouth. Unlock those juicy overtime hours to buy more and share with friends. Does not unlock the 25th hour of the day.</description>
+  <descriptionHyperlinks>
+    <HediffDef>HWLW_OvertimeHigh</HediffDef>
+    <HediffDef>PsychiteTolerance</HediffDef>
+    <HediffDef>PsychiteAddiction</HediffDef>
+  </descriptionHyperlinks>
+  <graphicData>
+    <texPath>Consumables/Drugs/OvertimeDrink</texPath>
+    <graphicClass>Graphic_StackCount</graphicClass>
+  </graphicData>
+  <rotatable>false</rotatable>
+  <stackLimit>75</stackLimit>
+  <statBases>
+    <MarketValue>45</MarketValue>
+    <Mass>0.13</Mass>
+    <Flammability>0.85</Flammability>
+    <DeteriorationRate>5</DeteriorationRate>
+    <Nutrition>0.3</Nutrition>
+  </statBases>
+  <techLevel>Industrial</techLevel>
+  <ingestible>
+    <foodType>Fluid, Processed</foodType>
+    <joyKind>Chemical</joyKind>
+    <joy>0.60</joy>
+    <drugCategory>Social</drugCategory>
+    <ingestSound>Ingest_Beer</ingestSound>
+    <ingestCommandString>Drink {0}</ingestCommandString>
+    <ingestReportString>Drinking {0}.</ingestReportString>
+    <useEatingSpeedStat>false</useEatingSpeedStat>
+    <outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>HWLW_OvertimeHigh</hediffDef>
+        <severity>0.85</severity>
+        <toleranceChemical>Psychite</toleranceChemical>
+      </li>
+      <li Class="IngestionOutcomeDoer_OffsetNeed">
+        <need>Rest</need>
+        <offset>0.30</offset>
+      </li>
+    </outcomeDoers>
+  </ingestible>
+  <comps>
+    <li Class="CompProperties_Drug">
+      <chemical>Psychite</chemical>
+      <addictiveness>0.03</addictiveness>
+      <existingAddictionSeverityOffset>0.20</existingAddictionSeverityOffset>
+      <needLevelOffset>0.90</needLevelOffset>
+      <listOrder>1010</listOrder>
+      <overdoseSeverityOffset>0.18~0.35</overdoseSeverityOffset>
+    </li>
+  </comps>
+</ThingDef>
+
+<HediffDef>
+  <defName>HWLW_OvertimeHigh</defName>
+  <hediffClass>Hediff_High</hediffClass>
+  <label>Overtime rush</label>
+  <labelNoun>an overtime rush</labelNoun>
+  <description>Active stimulants in the bloodstream.</description>
+  <defaultLabelColor>(1, 0, 0.5)</defaultLabelColor>
+  <scenarioCanAdd>true</scenarioCanAdd>
+  <maxSeverity>1.0</maxSeverity>
+  <isBad>false</isBad>
+  <comps>
+    <li Class="HediffCompProperties_SeverityPerDay">
+      <severityPerDay>-2.5</severityPerDay>
+      <showHoursToRecover>true</showHoursToRecover>
+    </li>
+  </comps>
+  <stages>
+    <li>
+      <statFactors>
+        <RestFallRateFactor>0.4</RestFallRateFactor>
+      </statFactors>
+      <capMods>
+        <li><capacity>Consciousness</capacity><offset>0.13</offset></li>
+        <li><capacity>Moving</capacity><offset>0.13</offset></li>
+        <li><capacity>BloodPumping</capacity><offset>0.13</offset></li>
+      </capMods>
+    </li>
+  </stages>
+</HediffDef>
+
+<ThoughtDef>
+  <defName>HWLW_OvertimeDrinkThought</defName>
+  <workerClass>ThoughtWorker_Hediff</workerClass>
+  <hediff>HWLW_OvertimeHigh</hediff>
+  <validWhileDespawned>true</validWhileDespawned>
+  <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+  <stages>
+    <li>
+      <label>Overtime rush</label>
+      <description>I feel energized and focused.</description>
+      <baseMoodEffect>13</baseMoodEffect>
+    </li>
+  </stages>
+</ThoughtDef>
+
+
+
+
+
+<ThingDef ParentName="DrugBase">
+  <defName>HWLW_SmokingPipe</defName>
+  <label>smoking pipe</label>
+  <description>A disposable wooden pipe used to smoke a special mixture compacted into a green ball. It is famous among lone travelers.</description>
+  <descriptionHyperlinks>
+    <HediffDef>HWLW_SmokingPipeHigh</HediffDef>
+    <HediffDef>SmokeleafTolerance</HediffDef>
+    <HediffDef>SmokeleafAddiction</HediffDef>
+  </descriptionHyperlinks>
+  <graphicData>
+    <texPath>Consumables/Drugs/SmokingPipe</texPath>
+    <graphicClass>Graphic_StackCount</graphicClass>
+  </graphicData>
+  <statBases>
+    <MarketValue>30</MarketValue>
+    <Mass>0.15</Mass>
+    <Flammability>1.15</Flammability>
+  </statBases>
+  <techLevel>Industrial</techLevel>
+  <ingestible>
+    <foodType>Plant, Processed</foodType>
+    <joyKind>Chemical</joyKind>
+    <joy>0.75</joy>
+    <drugCategory>Hard</drugCategory>
+    <baseIngestTicks>720</baseIngestTicks>
+    <nurseable>true</nurseable>
+    <ingestSound>Ingest_Smoke</ingestSound>
+    <ingestEffect>Smoke_Joint</ingestEffect>
+    <ingestCommandString>Smoke {0}</ingestCommandString>
+    <ingestReportString>Smoking {0}.</ingestReportString>
+    <ingestHoldUsesTable>false</ingestHoldUsesTable>
+    <ingestHoldOffsetStanding>
+      <northDefault><offset>(0.27,0,0.12)</offset><behind>true</behind></northDefault>
+      <east><offset>(0.47,0,0.12)</offset></east>
+      <south><offset>(0.27,0,0.12)</offset></south>
+      <west><offset>(-0.47,0,0.12)</offset></west>
+    </ingestHoldOffsetStanding>
+    <outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>HWLW_SmokingPipeHigh</hediffDef>
+        <severity>1.0</severity>
+      </li>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>SmokeleafTolerance</hediffDef>
+        <toleranceChemical>Smokeleaf</toleranceChemical>
+        <severity>0.060</severity>
+        <divideByBodySize>true</divideByBodySize>
+        <multiplyByGeneToleranceFactors>true</multiplyByGeneToleranceFactors>
+      </li>
+    </outcomeDoers>
+  </ingestible>
+  <comps>
+    <li Class="CompProperties_Drug">
+      <chemical>Smokeleaf</chemical>
+      <addictiveness>0.15</addictiveness>
+      <minToleranceToAddict>0.0</minToleranceToAddict>
+      <existingAddictionSeverityOffset>0.75</existingAddictionSeverityOffset>
+      <needLevelOffset>0.9</needLevelOffset>
+      <listOrder>1020</listOrder>
+    </li>
+  </comps>
+</ThingDef>
+
+<HediffDef>
+  <defName>HWLW_SmokingPipeHigh</defName>
+  <label>stoned on pipe</label>
+  <labelNoun>a pipe high</labelNoun>
+  <description>Chemicals in the bloodstream from a pipe.</description>
+  <hediffClass>Hediff_High</hediffClass>
+  <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+  <scenarioCanAdd>true</scenarioCanAdd>
+  <maxSeverity>1.0</maxSeverity>
+  <isBad>false</isBad>
+  <comps>
+    <li Class="HediffCompProperties_SeverityPerDay">
+      <severityPerDay>-2.75</severityPerDay>
+      <showHoursToRecover>true</showHoursToRecover>
+    </li>
+  </comps>
+  <stages>
+    <li>
+      <capMods>
+        <li><capacity>Sight</capacity><offset>0.50</offset></li>
+        <li><capacity>Hearing</capacity><offset>0.25</offset></li>
+        <li><capacity>Manipulation</capacity><offset>0.10</offset></li>
+        <li><capacity>Talking</capacity><offset>-0.50</offset></li>
+      </capMods>
+      <painFactor>0.50</painFactor>
+    </li>
+  </stages>
+</HediffDef>
+
+<ThoughtDef>
+  <defName>HWLW_SmokingPipeHigh</defName>
+  <workerClass>ThoughtWorker_Hediff</workerClass>
+  <hediff>HWLW_SmokingPipeHigh</hediff>
+  <validWhileDespawned>true</validWhileDespawned>
+  <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+  <stages>
+    <li>
+      <label>high on pipe</label>
+      <description>I don't care if I express myself poorly, let others understand whatever they want, I just want to feel like the protagonist.</description>
+      <baseMoodEffect>15</baseMoodEffect>
+    </li>
+  </stages>
+</ThoughtDef>
+
+
+
+
+
+<ThingDef ParentName="DrugBase">
+  <defName>HWLW_Fudel</defName>
+  <label>fudel</label>
+  <description>The chemicals that created it failed to nourish the body as intended, labeled a failure.</description>
+  <descriptionHyperlinks>
+    <HediffDef>HWLW_FudelHigh</HediffDef>
+    <HediffDef>WakeUpTolerance</HediffDef>
+    <HediffDef>WakeUpAddiction</HediffDef>
+    <HediffDef>HeartAttack</HediffDef>
+  </descriptionHyperlinks>
+  <graphicData>
+    <texPath>Consumables/Drugs/Fudel</texPath>
+    <graphicClass>Graphic_StackCount</graphicClass>
+  </graphicData>
+  <rotatable>false</rotatable>
+  <stackLimit>75</stackLimit>
+  <statBases>
+    <MarketValue>25</MarketValue>
+    <Mass>0.04</Mass>
+    <Flammability>0.7</Flammability>
+    <DeteriorationRate>1.25</DeteriorationRate>
+    <Nutrition>0.0</Nutrition>
+  </statBases>
+  <techLevel>Industrial</techLevel>
+  <ingestible>
+    <foodType>Fluid, Processed</foodType>
+    <joyKind>Chemical</joyKind>
+    <joy>0.40</joy>
+    <drugCategory>Hard</drugCategory>
+    <nurseable>true</nurseable>
+    <ingestSound>Ingest_Beer</ingestSound>
+    <ingestCommandString>Drink {0}</ingestCommandString>
+    <ingestReportString>Drinking {0}.</ingestReportString>
+    <outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>HWLW_FudelHigh</hediffDef>
+        <severity>1.0</severity>
+      </li>
+      <li Class="IngestionOutcomeDoer_OffsetNeed">
+        <need>Rest</need>
+        <offset>0.50</offset>
+      </li>
+    </outcomeDoers>
+  </ingestible>
+  <comps>
+    <li Class="CompProperties_Drug">
+      <chemical>WakeUp</chemical>
+      <addictiveness>0.02</addictiveness>
+      <existingAddictionSeverityOffset>0.10</existingAddictionSeverityOffset>
+      <needLevelOffset>0.90</needLevelOffset>
+      <listOrder>1015</listOrder>
+      <overdoseSeverityOffset>0.18~0.35</overdoseSeverityOffset>
+      <largeOverdoseChance>0.0025</largeOverdoseChance>
+    </li>
+  </comps>
+</ThingDef>
+
+<HediffDef>
+  <defName>HWLW_FudelHigh</defName>
+  <hediffClass>Hediff_High</hediffClass>
+  <label>fudel high</label>
+  <labelNoun>a fudel high</labelNoun>
+  <description>Positive and negative feelings are neutralized, only the chemical remains in the veins.</description>
+  <defaultLabelColor>(1, 0, 0.5)</defaultLabelColor>
+  <scenarioCanAdd>true</scenarioCanAdd>
+  <maxSeverity>1.0</maxSeverity>
+  <isBad>false</isBad>
+  <comps>
+    <li Class="HediffCompProperties_SeverityPerDay">
+      <severityPerDay>-3.0</severityPerDay>
+      <showHoursToRecover>true</showHoursToRecover>
+    </li>
+  </comps>
+  <stages>
+    <li>
+      <statFactors>
+        <RestFallRateFactor>0.8</RestFallRateFactor>
+      </statFactors>
+      <statOffsets>
+        <WorkSpeedGlobal>0.25</WorkSpeedGlobal>
+      </statOffsets>
+      <capMods>
+        <li><capacity>Consciousness</capacity><offset>0.05</offset></li>
+        <li><capacity>Moving</capacity><offset>0.05</offset></li>
+        <li><capacity>BloodPumping</capacity><offset>-0.05</offset></li>
+      </capMods>
+      <hediffGivers>
+        <li Class="HediffGiver_Random">
+          <hediff>HeartAttack</hediff>
+          <mtbDays>240</mtbDays>
+          <partsToAffect><li>Heart</li></partsToAffect>
+        </li>
+      </hediffGivers>
+    </li>
+  </stages>
+</HediffDef>
+
+
+
+
+
+<ThingDef ParentName="DrugBase">
+  <defName>HWLW_DustyGold</defName>
+  <label>dusty gold</label>
+  <description>Ambrosia-infused alcohol. Hard to define, impossible to forget.</description>
+  <descriptionHyperlinks>
+    <HediffDef>HWLW_DustyGoldHigh</HediffDef>
+    <HediffDef>AlcoholTolerance</HediffDef>
+    <HediffDef>AlcoholAddiction</HediffDef>
+    <HediffDef>ChemicalDamageModerate</HediffDef>
+  </descriptionHyperlinks>
+  <graphicData>
+    <texPath>Consumables/Drugs/DustyGold</texPath>
+    <graphicClass>Graphic_StackCount</graphicClass>
+  </graphicData>
+  <equippedAngleOffset>-150</equippedAngleOffset>
+  <rotatable>false</rotatable>
+  <stackLimit>25</stackLimit>
+  <statBases>
+    <DeteriorationRate>0.5</DeteriorationRate>
+    <MarketValue>27</MarketValue>
+    <Mass>0.3</Mass>
+    <Flammability>0.5</Flammability>
+    <Nutrition>0.17</Nutrition>
+  </statBases>
+  <possessionCount>2</possessionCount>
+  <techLevel>Industrial</techLevel>
+  <ingestible>
+    <foodType>Fluid, Processed, Liquor</foodType>
+    <joyKind>Chemical</joyKind>
+    <joy>0.37</joy>
+    <drugCategory>Social</drugCategory>
+    <ingestSound>Ingest_Beer</ingestSound>
+    <ingestCommandString>Drink {0}</ingestCommandString>
+    <ingestReportString>Drinking {0}.</ingestReportString>
+    <outcomeDoers>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>HWLW_DustyGoldHigh</hediffDef>
+        <severity>0.27</severity>
+        <toleranceChemical>Alcohol</toleranceChemical>
+      </li>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>AlcoholTolerance</hediffDef>
+        <severity>0.027</severity>
+        <divideByBodySize>true</divideByBodySize>
+        <multiplyByGeneToleranceFactors>true</multiplyByGeneToleranceFactors>
+      </li>
+    </outcomeDoers>
+  </ingestible>
+  <equipmentType>Primary</equipmentType>
+  <comps>
+    <li Class="CompProperties_Drug">
+      <chemical>Alcohol</chemical>
+      <addictiveness>0.037</addictiveness>
+      <minToleranceToAddict>0.17</minToleranceToAddict>
+      <existingAddictionSeverityOffset>0.27</existingAddictionSeverityOffset>
+      <needLevelOffset>0.9</needLevelOffset>
+      <listOrder>10</listOrder>
+    </li>
+    <li>
+      <compClass>CompEquippable</compClass>
+    </li>
+  </comps>
+  <tools>
+    <li>
+      <label>bottle</label>
+      <capacities>
+        <li>Blunt</li>
+      </capacities>
+      <power>9</power>
+      <cooldownTime>2</cooldownTime>
+    </li>
+  </tools>
+</ThingDef>
+
+<HediffDef>
+  <defName>HWLW_DustyGoldHigh</defName>
+  <hediffClass>Hediff_Alcohol</hediffClass>
+  <label>dusty gold</label>
+  <labelNoun>a dusty gold high</labelNoun>
+  <description>Ambrosia-infused alcohol in the bloodstream.</description>
+  <defaultLabelColor>(1, 0, 0.5)</defaultLabelColor>
+  <isBad>false</isBad>
+  <comps>
+    <li Class="HediffCompProperties_SeverityPerDay">
+      <severityPerDay>-0.75</severityPerDay>
+      <showHoursToRecover>true</showHoursToRecover>
+    </li>
+  </comps>
+  <stages>
+    <li>
+      <label>warm</label>
+      <painFactor>0.85</painFactor>
+      <statOffsets>
+        <MeleeDamageFactor>0.03</MeleeDamageFactor>
+      </statOffsets>
+      <capMods>
+        <li>
+          <capacity>Manipulation</capacity>
+          <offset>-0.03</offset>
+        </li>
+      </capMods>
+    </li>
+    <li>
+      <minSeverity>0.25</minSeverity>
+      <label>tipsy</label>
+      <painFactor>0.70</painFactor>
+      <socialFightChanceFactor>3</socialFightChanceFactor>
+      <statOffsets>
+        <MeleeDamageFactor>0.07</MeleeDamageFactor>
+      </statOffsets>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <postFactor>0.85</postFactor>
+        </li>
+        <li>
+          <capacity>Moving</capacity>
+          <offset>-0.05</offset>
+        </li>
+      </capMods>
+    </li>
+    <li>
+      <minSeverity>0.40</minSeverity>
+      <label>drunk</label>
+      <painFactor>0.55</painFactor>
+      <socialFightChanceFactor>5</socialFightChanceFactor>
+      <vomitMtbDays>0.75</vomitMtbDays>
+      <statOffsets>
+        <MeleeDamageFactor>0.14</MeleeDamageFactor>
+      </statOffsets>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <postFactor>0.70</postFactor>
+        </li>
+        <li>
+          <capacity>Moving</capacity>
+          <offset>-0.10</offset>
+        </li>
+      </capMods>
+    </li>
+    <li>
+      <minSeverity>0.70</minSeverity>
+      <label>hammered</label>
+      <painFactor>0.40</painFactor>
+      <socialFightChanceFactor>7</socialFightChanceFactor>
+      <vomitMtbDays>0.2</vomitMtbDays>
+      <statOffsets>
+        <MeleeDamageFactor>0.27</MeleeDamageFactor>
+      </statOffsets>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <postFactor>0.55</postFactor>
+        </li>
+        <li>
+          <capacity>Moving</capacity>
+          <offset>-0.15</offset>
+        </li>
+      </capMods>
+    </li>
+    <li>
+      <minSeverity>0.90</minSeverity>
+      <label>astral trip</label>
+      <painFactor>0</painFactor>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <setMax>0.10</setMax>
+        </li>
+      </capMods>
+      <hediffGivers>
+        <li Class="HediffGiver_Random">
+          <hediff>ChemicalDamageModerate</hediff>
+          <mtbDays>10</mtbDays>
+          <partsToAffect>
+            <li>Brain</li>
+          </partsToAffect>
+        </li>
+      </hediffGivers>
+    </li>
+  </stages>
+</HediffDef>
+
+<ThoughtDef>
+  <defName>HWLW_DustyGoldHigh</defName>
+  <workerClass>ThoughtWorker_Hediff</workerClass>
+  <hediff>HWLW_DustyGoldHigh</hediff>
+  <validWhileDespawned>true</validWhileDespawned>
+  <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+  <stages>
+    <li>
+      <label>dusty gold warmth</label>
+      <description>I feel warm and relaxed.</description>
+      <baseMoodEffect>15</baseMoodEffect>
+    </li>
+    <li>
+      <label>quite tipsy</label>
+      <description>I'm a bit wobbly! and it's very pleasant.</description>
+      <baseMoodEffect>20</baseMoodEffect>
+    </li>
+    <li>
+      <label>drunk</label>
+      <description>I feel full of ideas and don't want to think! I want to consume myself!</description>
+      <baseMoodEffect>25</baseMoodEffect>
+    </li>
+    <li>
+      <label>hammered</label>
+      <description>My! head! is! about! to! explode! Your! head! I! will! explode!</description>
+      <baseMoodEffect>30</baseMoodEffect>
+    </li>
+    <li>
+      <label>astral trip</label>
+      <description>I'm not here...</description>
+      <baseMoodEffect>35</baseMoodEffect>
+    </li>
+  </stages>
+</ThoughtDef>
+
+
+
+
+
+<ThingDef ParentName="DrugPillBase">
+    <defName>HWLW_Globulyxyne</defName>
+    <label>globulyxyne</label>
+    <description>A drug that supports the natural immune system; conscious use is recommended.</description>
+    <descriptionHyperlinks>
+      <HediffDef>HWLW_GlobulyxyneEffect</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Consumables/Globulyxyne</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MarketValue>24</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>HWLW_GlobulyxyneEffect</hediffDef>
+          <severity>1.0</severity>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Rest</need>
+          <offset>-0.3</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1000</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>HWLW_GlobulyxyneEffect</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <label>globulyxyne</label>
+    <description>Chemical enhancement of the immune response system.</description>
+    <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
+    <isBad>false</isBad>
+    <initialSeverity>0.5</initialSeverity>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <painOffset>-0.2</painOffset>
+        <statOffsets>
+          <ImmunityGainSpeed>0.40</ImmunityGainSpeed>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.1</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>
